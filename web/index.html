@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cricket Intelligence</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Cricket Intelligence</h1>
+      <p id="coverage">Ask me about IPL matches and player statistics.</p>
+    </header>
+
+    <section class="examples" aria-label="Example questions">
+      <button type="button" data-question="How many sixes did KL Rahul hit in 2018?">KL Rahul's sixes in 2018</button>
+      <button type="button" data-question="Who won CSK vs MI on 21 May 2013?">CSK vs MI, 21 May 2013</button>
+      <button type="button" data-question="Compare KL Rahul's runs in 2018 and 2020." data-mode="agent">Compare KL Rahul's seasons</button>
+    </section>
+
+    <section id="chat" aria-live="polite" aria-label="Conversation"></section>
+
+    <form id="form">
+      <label for="question">Your question</label>
+      <div class="input-row">
+        <input id="question" name="question" maxlength="500" autocomplete="off"
+               placeholder="How many sixes did KL Rahul hit in 2018?" required>
+        <button id="send" type="submit">Ask</button>
+      </div>
+      <div class="options">
+        <label class="check"><input id="agent" type="checkbox"> Use agent for multi-step questions</label>
+        <label class="check"><input id="llm" type="checkbox" checked> Use Groq to write answers</label>
+        <button id="clear" type="button" class="link">Clear chat</button>
+      </div>
+    </form>
+    <footer>Data from <a href="https://cricsheet.org/" target="_blank" rel="noopener noreferrer">Cricsheet</a>.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

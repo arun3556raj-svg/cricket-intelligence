@@ -1,0 +1,17 @@
+{
+  "base_model": "cross-encoder/ms-marco-TinyBERT-L2-v2",
+  "training_pairs": 240,
+  "epochs": 1,
+  "device": "cpu",
+  "training_seconds": 10.25,
+  "before": {
+    "questions": 82,
+    "top1": 41,
+    "mrr": 0.6497
+  },
+  "after": {
+    "questions": 82,
+    "top1": 40,
+    "mrr": 0.6424
+  }
+}

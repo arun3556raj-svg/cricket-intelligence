@@ -1,0 +1,853 @@
+{
+  "stats": [
+    {
+      "id": "B001",
+      "variant": "question_fan_name",
+      "question": "How many runs did Jos Buttler score in IPL 2022?",
+      "gold": "863",
+      "answer": "Jos Buttler scored 863 runs in IPL 2022.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B002",
+      "variant": "question_fan_name",
+      "question": "How many runs did Shubman Gill score in IPL 2023?",
+      "gold": "890",
+      "answer": "Shubman Gill scored 890 runs in IPL 2023.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B003",
+      "variant": "question_fan_name",
+      "question": "How many runs did Virat Kohli score in IPL 2024?",
+      "gold": "741",
+      "answer": "Virat Kohli scored 741 runs in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B004",
+      "variant": "question_fan_name",
+      "question": "How many runs did Sai Sudharsan score in IPL 2025?",
+      "gold": "759",
+      "answer": "Sai Sudharsan scored 759 runs in IPL 2025.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B005",
+      "variant": "question_fan_name",
+      "question": "How many runs did Vaibhav Suryavanshi score in IPL 2026?",
+      "gold": "776",
+      "answer": "Vaibhav Suryavanshi scored 776 runs in IPL 2026.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B006",
+      "variant": "question_fan_name",
+      "question": "How many wickets did Yuzvendra Chahal take in IPL 2022?",
+      "gold": "27",
+      "answer": "Yuzvendra Chahal took 27 wickets in IPL 2022.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B007",
+      "variant": "question_fan_name",
+      "question": "How many wickets did Mohammed Shami take in IPL 2023?",
+      "gold": "28",
+      "answer": "Mohammed Shami took 28 wickets in IPL 2023.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B008",
+      "variant": "question_fan_name",
+      "question": "How many wickets did Harshal Patel take in IPL 2024?",
+      "gold": "24",
+      "answer": "Harshal Patel took 24 wickets in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B009",
+      "variant": "question_fan_name",
+      "question": "How many wickets did Prasidh Krishna take in IPL 2025?",
+      "gold": "25",
+      "answer": "Prasidh Krishna took 25 wickets in IPL 2025.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B010",
+      "variant": "question_fan_name",
+      "question": "How many wickets did Kagiso Rabada take in IPL 2026?",
+      "gold": "29",
+      "answer": "Kagiso Rabada took 29 wickets in IPL 2026.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B011",
+      "variant": "question_fan_name",
+      "question": "How many sixes were hit in IPL 2008?",
+      "gold": "622",
+      "answer": "Batters hit 622 sixes in IPL 2008.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B012",
+      "variant": "question_fan_name",
+      "question": "How many sixes were hit in IPL 2009?",
+      "gold": "506",
+      "answer": "Batters hit 506 sixes in IPL 2009.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B013",
+      "variant": "question_fan_name",
+      "question": "How many sixes were hit in IPL 2010?",
+      "gold": "585",
+      "answer": "Batters hit 585 sixes in IPL 2010.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B014",
+      "variant": "question_fan_name",
+      "question": "How many sixes were hit in IPL 2011?",
+      "gold": "639",
+      "answer": "Batters hit 639 sixes in IPL 2011.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B015",
+      "variant": "question_fan_name",
+      "question": "How many sixes were hit in IPL 2012?",
+      "gold": "731",
+      "answer": "Batters hit 731 sixes in IPL 2012.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B016",
+      "variant": "question_fan_name",
+      "question": "Who has hit the most runs in IPL history, and how many?",
+      "gold": "Virat Kohli: 9336",
+      "answer": "Virat Kohli has the most runs across the IPL seasons in my data, with 9336.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B017",
+      "variant": "question_fan_name",
+      "question": "Who has hit the most wickets in IPL history, and how many?",
+      "gold": "Yuzvendra Chahal: 233",
+      "answer": "Yuzvendra Chahal has the most wickets across the IPL seasons in my data, with 233.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B018",
+      "variant": "question_fan_name",
+      "question": "Who has hit the most sixes in IPL history, and how many?",
+      "gold": "Chris Gayle: 357",
+      "answer": "Chris Gayle has the most sixes across the IPL seasons in my data, with 357.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B019",
+      "variant": "question_fan_name",
+      "question": "What is the highest team innings total in IPL history?",
+      "gold": "Sunrisers Hyderabad: 287 (IPL 2024)",
+      "answer": "The highest innings total across the IPL seasons in my data: Sunrisers Hyderabad scored 287 in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B020",
+      "variant": "question_fan_name",
+      "question": "Which team has won the most IPL matches, and how many?",
+      "gold": "Mumbai Indians: 155",
+      "answer": "Mumbai Indians won the most matches across the IPL seasons in my data, with 157 wins.",
+      "correct": false,
+      "route": "stats"
+    },
+    {
+      "id": "B021",
+      "variant": "question_fan_name",
+      "question": "How many matches did Mumbai Indians win in IPL 2026?",
+      "gold": "4",
+      "answer": "Mumbai Indians won 4 matches in IPL 2026.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B022",
+      "variant": "question_fan_name",
+      "question": "How many matches did Kolkata Knight Riders win in IPL 2026?",
+      "gold": "5",
+      "answer": "Kolkata Knight Riders won 6 matches in IPL 2026.",
+      "correct": false,
+      "route": "stats"
+    },
+    {
+      "id": "B023",
+      "variant": "question_fan_name",
+      "question": "What is Mumbai Indians's highest innings total in IPL?",
+      "gold": "247",
+      "answer": "The highest innings total across the IPL seasons in my data: Mumbai Indians scored 247 in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B024",
+      "variant": "question_fan_name",
+      "question": "What is Chennai Super Kings's highest innings total in IPL?",
+      "gold": "246",
+      "answer": "The highest innings total across the IPL seasons in my data: Chennai Super Kings scored 246 in IPL 2010.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B025",
+      "variant": "question_fan_name",
+      "question": "How many matches have been played at Wankhede Stadium?",
+      "gold": "132",
+      "answer": "There are 132 matches across the IPL seasons in my data at Wankhede Stadium, Mumbai.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B026",
+      "variant": "question_fan_name",
+      "question": "What is the highest innings total at M Chinnaswamy Stadium in Bangalore or Bengaluru?",
+      "gold": "Sunrisers Hyderabad: 287 (IPL 2024)",
+      "answer": "The highest innings total across the IPL seasons in my data at M Chinnaswamy Stadium: Sunrisers Hyderabad scored 287 in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B027",
+      "variant": "question_fan_name",
+      "question": "How many matches have been played at M Chinnaswamy Stadium in Bangalore or Bengaluru?",
+      "gold": "104",
+      "answer": "There are 104 matches across the IPL seasons in my data at M Chinnaswamy Stadium.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B028",
+      "variant": "question_fan_name",
+      "question": "In IPL 2016, who scored more, Virat Kohli or Rohit Sharma?",
+      "gold": "Virat Kohli: 973; Rohit Sharma: 489; Virat Kohli scored more",
+      "answer": "Virat Kohli: 973 runs; Rohit Sharma: 489 runs, in IPL 2016. Virat Kohli had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B029",
+      "variant": "question_fan_name",
+      "question": "In IPL 2017, who scored more, David Warner or Shikhar Dhawan?",
+      "gold": "David Warner: 641; Shikhar Dhawan: 479; David Warner scored more",
+      "answer": "David Warner: 641 runs; Shikhar Dhawan: 479 runs, in IPL 2017. David Warner had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B030",
+      "variant": "question_fan_name",
+      "question": "In IPL 2018, who scored more, MS Dhoni or Suresh Raina?",
+      "gold": "MS Dhoni: 455; Suresh Raina: 445; MS Dhoni scored more",
+      "answer": "MS Dhoni: 455 runs; Suresh Raina: 445 runs, in IPL 2018. MS Dhoni had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B031",
+      "variant": "question_fan_name",
+      "question": "In IPL 2019, who scored more, AB de Villiers or Chris Gayle?",
+      "gold": "AB de Villiers: 442; Chris Gayle: 490; Chris Gayle scored more",
+      "answer": "AB de Villiers: 442 runs; Chris Gayle: 490 runs, in IPL 2019. Chris Gayle had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B032",
+      "variant": "question_fan_name",
+      "question": "In IPL 2020, who scored more, KL Rahul or Ajinkya Rahane?",
+      "gold": "KL Rahul: 670; Ajinkya Rahane: 113; KL Rahul scored more",
+      "answer": "KL Rahul: 670 runs; Ajinkya Rahane: 113 runs, in IPL 2020. KL Rahul had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B033",
+      "variant": "question_fan_name",
+      "question": "Who was the top scorer for Sunrisers Hyderabad in IPL 2017?",
+      "gold": "David Warner: 641",
+      "answer": "David Warner has the most runs in IPL 2017 in matches involving Sunrisers Hyderabad, with 641.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B034",
+      "variant": "question_fan_name",
+      "question": "Who was the top scorer for Mumbai Indians in IPL 2019?",
+      "gold": "Quinton de Kock: 529",
+      "answer": "Quinton de Kock has the most runs in IPL 2019 in matches involving Mumbai Indians, with 529.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B035",
+      "variant": "question_fan_name",
+      "question": "Who was the top scorer for Gujarat Titans in IPL 2023?",
+      "gold": "Shubman Gill: 890",
+      "answer": "Shubman Gill has the most runs in IPL 2023 in matches involving Gujarat Titans, with 890.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B036",
+      "variant": "question_fan_name",
+      "question": "Who was the top wicket-taker for Chennai Super Kings in IPL 2024?",
+      "gold": "TU Deshpande: 17",
+      "answer": "Tushar Deshpande has the most wickets in IPL 2024 in matches involving Chennai Super Kings, with 17.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B037",
+      "variant": "question_fan_name",
+      "question": "Who was the top wicket-taker for Rajasthan Royals in IPL 2022?",
+      "gold": "Yuzvendra Chahal: 27",
+      "answer": "Yuzvendra Chahal has the most wickets in IPL 2022 in matches involving Rajasthan Royals, with 27.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B038",
+      "variant": "question_fan_name",
+      "question": "How many matches were played in IPL 2008?",
+      "gold": "58",
+      "answer": "There are 58 matches in IPL 2008.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B039",
+      "variant": "question_fan_name",
+      "question": "How many matches were played in IPL 2010?",
+      "gold": "60",
+      "answer": "There are 60 matches in IPL 2010.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B040",
+      "variant": "question_fan_name",
+      "question": "How many matches were played in IPL 2016?",
+      "gold": "60",
+      "answer": "There are 60 matches in IPL 2016.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B001",
+      "variant": "question_cricsheet_name",
+      "question": "How many runs did JC Buttler score in IPL 2022?",
+      "gold": "863",
+      "answer": "Jos Buttler scored 863 runs in IPL 2022.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B002",
+      "variant": "question_cricsheet_name",
+      "question": "How many runs did Shubman Gill score in IPL 2023?",
+      "gold": "890",
+      "answer": "Shubman Gill scored 890 runs in IPL 2023.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B003",
+      "variant": "question_cricsheet_name",
+      "question": "How many runs did V Kohli score in IPL 2024?",
+      "gold": "741",
+      "answer": "Virat Kohli scored 741 runs in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B004",
+      "variant": "question_cricsheet_name",
+      "question": "How many runs did B Sai Sudharsan score in IPL 2025?",
+      "gold": "759",
+      "answer": "Sai Sudharsan scored 759 runs in IPL 2025.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B005",
+      "variant": "question_cricsheet_name",
+      "question": "How many runs did V Suryavanshi score in IPL 2026?",
+      "gold": "776",
+      "answer": "Vaibhav Suryavanshi scored 776 runs in IPL 2026.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B006",
+      "variant": "question_cricsheet_name",
+      "question": "How many wickets did YS Chahal take in IPL 2022?",
+      "gold": "27",
+      "answer": "Yuzvendra Chahal took 27 wickets in IPL 2022.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B007",
+      "variant": "question_cricsheet_name",
+      "question": "How many wickets did Mohammed Shami take in IPL 2023?",
+      "gold": "28",
+      "answer": "Mohammed Shami took 28 wickets in IPL 2023.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B008",
+      "variant": "question_cricsheet_name",
+      "question": "How many wickets did HV Patel take in IPL 2024?",
+      "gold": "24",
+      "answer": "Harshal Patel took 24 wickets in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B009",
+      "variant": "question_cricsheet_name",
+      "question": "How many wickets did M Prasidh Krishna take in IPL 2025?",
+      "gold": "25",
+      "answer": "Prasidh Krishna took 25 wickets in IPL 2025.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B010",
+      "variant": "question_cricsheet_name",
+      "question": "How many wickets did K Rabada take in IPL 2026?",
+      "gold": "29",
+      "answer": "Kagiso Rabada took 29 wickets in IPL 2026.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B011",
+      "variant": "question_cricsheet_name",
+      "question": "How many sixes were hit in IPL 2008?",
+      "gold": "622",
+      "answer": "Batters hit 622 sixes in IPL 2008.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B012",
+      "variant": "question_cricsheet_name",
+      "question": "How many sixes were hit in IPL 2009?",
+      "gold": "506",
+      "answer": "Batters hit 506 sixes in IPL 2009.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B013",
+      "variant": "question_cricsheet_name",
+      "question": "How many sixes were hit in IPL 2010?",
+      "gold": "585",
+      "answer": "Batters hit 585 sixes in IPL 2010.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B014",
+      "variant": "question_cricsheet_name",
+      "question": "How many sixes were hit in IPL 2011?",
+      "gold": "639",
+      "answer": "Batters hit 639 sixes in IPL 2011.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B015",
+      "variant": "question_cricsheet_name",
+      "question": "How many sixes were hit in IPL 2012?",
+      "gold": "731",
+      "answer": "Batters hit 731 sixes in IPL 2012.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B016",
+      "variant": "question_cricsheet_name",
+      "question": "Who has hit the most runs in IPL history, and how many?",
+      "gold": "Virat Kohli: 9336",
+      "answer": "Virat Kohli has the most runs across the IPL seasons in my data, with 9336.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B017",
+      "variant": "question_cricsheet_name",
+      "question": "Who has hit the most wickets in IPL history, and how many?",
+      "gold": "Yuzvendra Chahal: 233",
+      "answer": "Yuzvendra Chahal has the most wickets across the IPL seasons in my data, with 233.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B018",
+      "variant": "question_cricsheet_name",
+      "question": "Who has hit the most sixes in IPL history, and how many?",
+      "gold": "Chris Gayle: 357",
+      "answer": "Chris Gayle has the most sixes across the IPL seasons in my data, with 357.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B019",
+      "variant": "question_cricsheet_name",
+      "question": "What is the highest team innings total in IPL history?",
+      "gold": "Sunrisers Hyderabad: 287 (IPL 2024)",
+      "answer": "The highest innings total across the IPL seasons in my data: Sunrisers Hyderabad scored 287 in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B020",
+      "variant": "question_cricsheet_name",
+      "question": "Which team has won the most IPL matches, and how many?",
+      "gold": "Mumbai Indians: 155",
+      "answer": "Mumbai Indians won the most matches across the IPL seasons in my data, with 157 wins.",
+      "correct": false,
+      "route": "stats"
+    },
+    {
+      "id": "B021",
+      "variant": "question_cricsheet_name",
+      "question": "How many matches did Mumbai Indians win in IPL season 2026?",
+      "gold": "4",
+      "answer": "Mumbai Indians won 4 matches in IPL 2026.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B022",
+      "variant": "question_cricsheet_name",
+      "question": "How many matches did Kolkata Knight Riders win in IPL season 2026?",
+      "gold": "5",
+      "answer": "Kolkata Knight Riders won 6 matches in IPL 2026.",
+      "correct": false,
+      "route": "stats"
+    },
+    {
+      "id": "B023",
+      "variant": "question_cricsheet_name",
+      "question": "What is Mumbai Indians's highest innings total in IPL?",
+      "gold": "247",
+      "answer": "The highest innings total across the IPL seasons in my data: Mumbai Indians scored 247 in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B024",
+      "variant": "question_cricsheet_name",
+      "question": "What is Chennai Super Kings's highest innings total in IPL?",
+      "gold": "246",
+      "answer": "The highest innings total across the IPL seasons in my data: Chennai Super Kings scored 246 in IPL 2010.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B025",
+      "variant": "question_cricsheet_name",
+      "question": "How many matches have been played at Wankhede Stadium?",
+      "gold": "132",
+      "answer": "There are 132 matches across the IPL seasons in my data at Wankhede Stadium, Mumbai.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B026",
+      "variant": "question_cricsheet_name",
+      "question": "What is the highest innings total at M Chinnaswamy Stadium in Bangalore or Bengaluru?",
+      "gold": "Sunrisers Hyderabad: 287 (IPL 2024)",
+      "answer": "The highest innings total across the IPL seasons in my data at M Chinnaswamy Stadium: Sunrisers Hyderabad scored 287 in IPL 2024.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B027",
+      "variant": "question_cricsheet_name",
+      "question": "How many matches have been played at M Chinnaswamy Stadium in Bangalore or Bengaluru?",
+      "gold": "104",
+      "answer": "There are 104 matches across the IPL seasons in my data at M Chinnaswamy Stadium.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B028",
+      "variant": "question_cricsheet_name",
+      "question": "In Cricsheet season 2016, who scored more, V Kohli or RG Sharma?",
+      "gold": "Virat Kohli: 973; Rohit Sharma: 489; Virat Kohli scored more",
+      "answer": "Virat Kohli: 973 runs; Rohit Sharma: 489 runs, in IPL 2016. Virat Kohli had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B029",
+      "variant": "question_cricsheet_name",
+      "question": "In Cricsheet season 2017, who scored more, DA Warner or S Dhawan?",
+      "gold": "David Warner: 641; Shikhar Dhawan: 479; David Warner scored more",
+      "answer": "David Warner: 641 runs; Shikhar Dhawan: 479 runs, in IPL 2017. David Warner had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B030",
+      "variant": "question_cricsheet_name",
+      "question": "In Cricsheet season 2018, who scored more, MS Dhoni or SK Raina?",
+      "gold": "MS Dhoni: 455; Suresh Raina: 445; MS Dhoni scored more",
+      "answer": "MS Dhoni: 455 runs; Suresh Raina: 445 runs, in IPL 2018. MS Dhoni had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B031",
+      "variant": "question_cricsheet_name",
+      "question": "In Cricsheet season 2019, who scored more, AB de Villiers or CH Gayle?",
+      "gold": "AB de Villiers: 442; Chris Gayle: 490; Chris Gayle scored more",
+      "answer": "AB de Villiers: 442 runs; Chris Gayle: 490 runs, in IPL 2019. Chris Gayle had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B032",
+      "variant": "question_cricsheet_name",
+      "question": "In Cricsheet season 2020/21, who scored more, KL Rahul or AM Rahane?",
+      "gold": "KL Rahul: 670; Ajinkya Rahane: 113; KL Rahul scored more",
+      "answer": "KL Rahul: 670 runs; Ajinkya Rahane: 113 runs, in IPL 2020. KL Rahul had more.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B033",
+      "variant": "question_cricsheet_name",
+      "question": "Who was the top scorer for Sunrisers Hyderabad in Cricsheet season 2017?",
+      "gold": "David Warner: 641",
+      "answer": "David Warner has the most runs in IPL 2017 in matches involving Sunrisers Hyderabad, with 641.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B034",
+      "variant": "question_cricsheet_name",
+      "question": "Who was the top scorer for Mumbai Indians in Cricsheet season 2019?",
+      "gold": "Quinton de Kock: 529",
+      "answer": "Quinton de Kock has the most runs in IPL 2019 in matches involving Mumbai Indians, with 529.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B035",
+      "variant": "question_cricsheet_name",
+      "question": "Who was the top scorer for Gujarat Titans in Cricsheet season 2023?",
+      "gold": "Shubman Gill: 890",
+      "answer": "Shubman Gill has the most runs in IPL 2023 in matches involving Gujarat Titans, with 890.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B036",
+      "variant": "question_cricsheet_name",
+      "question": "Who was the top wicket-taker for Chennai Super Kings in Cricsheet season 2024?",
+      "gold": "TU Deshpande: 17",
+      "answer": "Tushar Deshpande has the most wickets in IPL 2024 in matches involving Chennai Super Kings, with 17.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B037",
+      "variant": "question_cricsheet_name",
+      "question": "Who was the top wicket-taker for Rajasthan Royals in Cricsheet season 2022?",
+      "gold": "Yuzvendra Chahal: 27",
+      "answer": "Yuzvendra Chahal has the most wickets in IPL 2022 in matches involving Rajasthan Royals, with 27.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B038",
+      "variant": "question_cricsheet_name",
+      "question": "How many matches were played in Cricsheet season 2007/08?",
+      "gold": "58",
+      "answer": "There are 58 matches in IPL 2008.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B039",
+      "variant": "question_cricsheet_name",
+      "question": "How many matches were played in Cricsheet season 2009/10?",
+      "gold": "60",
+      "answer": "There are 60 matches in IPL 2010.",
+      "correct": true,
+      "route": "stats"
+    },
+    {
+      "id": "B040",
+      "variant": "question_cricsheet_name",
+      "question": "How many matches were played in Cricsheet season 2016?",
+      "gold": "60",
+      "answer": "There are 60 matches in IPL 2016.",
+      "correct": true,
+      "route": "stats"
+    }
+  ],
+  "external": [
+    {
+      "label": "KL Rahul sixes in IPL 2018",
+      "question": "How many sixes did KL Rahul hit in 2018?",
+      "external_value": 32,
+      "source": "https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats",
+      "checked_on": "2026-12-28",
+      "actual": 32,
+      "correct": true
+    },
+    {
+      "label": "KL Rahul runs in IPL 2018",
+      "question": "How many runs did KL Rahul score in 2018?",
+      "external_value": 659,
+      "source": "https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats",
+      "checked_on": "2026-12-28",
+      "actual": 659,
+      "correct": true
+    },
+    {
+      "label": "KL Rahul fours in IPL 2018",
+      "question": "How many fours did KL Rahul hit in 2018?",
+      "external_value": 66,
+      "source": "https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats",
+      "checked_on": "2026-12-28",
+      "actual": 66,
+      "correct": true
+    },
+    {
+      "label": "KL Rahul runs in IPL 2020",
+      "question": "How many runs did KL Rahul score in IPL 2020?",
+      "external_value": 670,
+      "source": "https://en.wikipedia.org/wiki/2020_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 670,
+      "correct": true
+    },
+    {
+      "label": "Virat Kohli runs in IPL 2016",
+      "question": "How many runs did Virat Kohli score in IPL 2016?",
+      "external_value": 973,
+      "source": "https://en.wikipedia.org/wiki/2016_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 973,
+      "correct": true
+    },
+    {
+      "label": "David Warner runs in IPL 2017",
+      "question": "How many runs did David Warner score in IPL 2017?",
+      "external_value": 641,
+      "source": "https://en.wikipedia.org/wiki/2017_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 641,
+      "correct": true
+    },
+    {
+      "label": "Jos Buttler runs in IPL 2022",
+      "question": "How many runs did Jos Buttler score in IPL 2022?",
+      "external_value": 863,
+      "source": "https://en.wikipedia.org/wiki/2022_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 863,
+      "correct": true
+    },
+    {
+      "label": "Yuzvendra Chahal wickets in IPL 2022",
+      "question": "How many wickets did Yuzvendra Chahal take in IPL 2022?",
+      "external_value": 27,
+      "source": "https://en.wikipedia.org/wiki/2022_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 27,
+      "correct": true
+    },
+    {
+      "label": "Shubman Gill runs in IPL 2023",
+      "question": "How many runs did Shubman Gill score in IPL 2023?",
+      "external_value": 890,
+      "source": "https://en.wikipedia.org/wiki/2023_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 890,
+      "correct": true
+    },
+    {
+      "label": "Mohammed Shami wickets in IPL 2023",
+      "question": "How many wickets did Mohammed Shami take in IPL 2023?",
+      "external_value": 28,
+      "source": "https://en.wikipedia.org/wiki/2023_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 28,
+      "correct": true
+    },
+    {
+      "label": "Harshal Patel wickets in IPL 2024",
+      "question": "How many wickets did Harshal Patel take in IPL 2024?",
+      "external_value": 24,
+      "source": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 24,
+      "correct": true
+    },
+    {
+      "label": "Highest innings in IPL 2024",
+      "question": "What is the highest innings total in IPL 2024?",
+      "external_value": 287,
+      "source": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 287,
+      "correct": true
+    },
+    {
+      "label": "Matches in IPL 2018",
+      "question": "How many matches were played in IPL 2018?",
+      "external_value": 60,
+      "source": "https://en.wikipedia.org/wiki/2018_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "actual": 60,
+      "correct": true
+    },
+    {
+      "label": "Matches in IPL 2024",
+      "question": "How many matches were played in IPL 2024?",
+      "external_value": 74,
+      "source": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+      "checked_on": "2026-12-28",
+      "note": "Wikipedia says the tournament featured 74 matches. The downloaded Cricsheet data contains 71 files for 2024. The three missing matches were abandoned because of rain without a ball being bowled: Gujarat Titans vs Kolkata Knight Riders on 13 May 2024 (1426301), Sunrisers Hyderabad vs Gujarat Titans on 16 May 2024 (1426304), and Rajasthan Royals vs Kolkata Knight Riders on 19 May 2024 (1426308).",
+      "actual": 71,
+      "correct": false
+    }
+  ]
+}

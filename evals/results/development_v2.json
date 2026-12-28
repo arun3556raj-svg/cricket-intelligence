@@ -1,0 +1,6827 @@
+{
+  "questions_sha256": "584dda6d07a9ea2f03de118bb73a1ccf39296c63af5eb69ec2388b42e2430021",
+  "chunks_sha256": "4cc38650c1d32d4737cf6049b087e3178e6fbfa6efa07d4cab7fbd31c7fe8844",
+  "code_commit": "144072a301a1d7350160247da4666426fa325d48",
+  "started_at": "2026-12-28T09:06:09+00:00",
+  "retrieval": {
+    "v1": {
+      "name": "IDF keyword search",
+      "overall": {
+        "questions": 30,
+        "top1": 16,
+        "top5": 30,
+        "mrr": 0.7139,
+        "median_ms": 9.83,
+        "p95_ms": 23.43
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 12,
+          "top5": 17,
+          "mrr": 0.8284,
+          "median_ms": 9.83,
+          "p95_ms": 79.55
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 4,
+          "top5": 13,
+          "mrr": 0.5641,
+          "median_ms": 9.9,
+          "p95_ms": 19.15
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336039_summary",
+            "336039_innings_1",
+            "336039_innings_2",
+            "336028_summary",
+            "336013_summary"
+          ],
+          "ms": 327.363
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "1473475_summary",
+            "392185_summary",
+            "392234_summary",
+            "1304088_summary",
+            "419155_innings_1"
+          ],
+          "ms": 9.977
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "419136_summary",
+            "419136_innings_1",
+            "419136_innings_2",
+            "1178403_summary",
+            "548331_summary"
+          ],
+          "ms": 10.574
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "501251_summary",
+            "501251_innings_1",
+            "501251_innings_2",
+            "501237_summary",
+            "501237_innings_1"
+          ],
+          "ms": 9.37
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "548372_summary",
+            "548372_innings_1",
+            "548327_innings_2",
+            "548372_innings_2",
+            "548356_innings_2"
+          ],
+          "ms": 10.162
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 4,
+          "retrieved": [
+            "598036_summary",
+            "598032_innings_1",
+            "598036_innings_1",
+            "598036_innings_2",
+            "598037_summary"
+          ],
+          "ms": 28.207
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734019_summary",
+            "734039_summary",
+            "829767_summary",
+            "548374_summary",
+            "734019_innings_1"
+          ],
+          "ms": 17.592
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "829739_innings_1",
+            "829739_innings_2",
+            "829739_summary",
+            "1082622_innings_2",
+            "829761_innings_1"
+          ],
+          "ms": 9.656
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980939_summary",
+            "980939_innings_1",
+            "980939_innings_2",
+            "980901_summary",
+            "980911_summary"
+          ],
+          "ms": 8.999
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "1082642_innings_1",
+            "1082642_innings_2",
+            "1082642_summary",
+            "1082599_innings_1",
+            "1082599_innings_2"
+          ],
+          "ms": 7.632
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1136588_innings_1",
+            "1136588_innings_2",
+            "1136588_summary",
+            "1136567_innings_1",
+            "1136583_innings_1"
+          ],
+          "ms": 9.899
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1178417_summary",
+            "1178417_innings_2",
+            "1178417_innings_1",
+            "1175368_summary",
+            "1178393_summary"
+          ],
+          "ms": 7.737
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "1216527_innings_1",
+            "1216527_innings_2",
+            "1216527_summary",
+            "1216493_innings_1",
+            "1216493_innings_2"
+          ],
+          "ms": 13.113
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1254079_summary",
+            "1254059_innings_2",
+            "1254079_innings_1",
+            "1254079_innings_2",
+            "1254059_summary"
+          ],
+          "ms": 6.362
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1304100_summary",
+            "1304101_summary",
+            "1304100_innings_2",
+            "1304074_summary",
+            "1304082_summary"
+          ],
+          "ms": 6.545
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": 3,
+          "retrieved": [
+            "1359536_summary",
+            "1370350_summary",
+            "1359536_innings_1",
+            "1359536_innings_2",
+            "1359544_innings_2"
+          ],
+          "ms": 9.333
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": 4,
+          "retrieved": [
+            "1422129_innings_2",
+            "1426266_innings_2",
+            "1426292_summary",
+            "1426292_innings_1",
+            "1426302_innings_2"
+          ],
+          "ms": 7.498
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1473454_summary",
+            "1473461_summary",
+            "1529278_summary",
+            "1473454_innings_1",
+            "1473483_innings_1"
+          ],
+          "ms": 9.469
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1529309_summary",
+            "1529280_summary",
+            "1529309_innings_1",
+            "1529309_innings_2",
+            "1529287_summary"
+          ],
+          "ms": 9.166
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "336012_innings_1",
+            "336012_innings_2",
+            "336012_summary",
+            "336018_innings_1",
+            "336039_innings_1"
+          ],
+          "ms": 9.835
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "392220_summary",
+            "392220_innings_1",
+            "392220_innings_2",
+            "392216_summary",
+            "392217_summary"
+          ],
+          "ms": 9.83
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "419135_summary",
+            "419135_innings_1",
+            "419135_innings_2",
+            "419106_innings_1",
+            "419106_innings_2"
+          ],
+          "ms": 10.217
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 4,
+          "retrieved": [
+            "501251_summary",
+            "501251_innings_2",
+            "501237_summary",
+            "501237_innings_1",
+            "501260_summary"
+          ],
+          "ms": 12.123
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "548380_summary",
+            "548380_innings_1",
+            "548380_innings_2",
+            "548364_summary",
+            "548316_summary"
+          ],
+          "ms": 7.075
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "598062_summary",
+            "598062_innings_1",
+            "336009_summary",
+            "501253_summary",
+            "598073_innings_2"
+          ],
+          "ms": 10.829
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734007_summary",
+            "729295_summary",
+            "734007_innings_1",
+            "598056_summary",
+            "829799_summary"
+          ],
+          "ms": 11.363
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": 4,
+          "retrieved": [
+            "829797_summary",
+            "336033_summary",
+            "829797_innings_1",
+            "829797_innings_2",
+            "419137_summary"
+          ],
+          "ms": 10.662
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980929_innings_2",
+            "980929_innings_1",
+            "980929_summary",
+            "981007_innings_1",
+            "981007_innings_2"
+          ],
+          "ms": 8.577
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 4,
+          "retrieved": [
+            "1082632_summary",
+            "1082640_summary",
+            "1082640_innings_2",
+            "1082632_innings_1",
+            "1082632_innings_2"
+          ],
+          "ms": 10.322
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary",
+            "1136566_summary",
+            "419111_summary",
+            "548345_summary",
+            "1136590_summary"
+          ],
+          "ms": 8.745
+        }
+      ]
+    },
+    "v2": {
+      "name": "BM25",
+      "overall": {
+        "questions": 30,
+        "top1": 15,
+        "top5": 28,
+        "mrr": 0.6731,
+        "median_ms": 15.66,
+        "p95_ms": 21.18
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 11,
+          "top5": 17,
+          "mrr": 0.7863,
+          "median_ms": 15.88,
+          "p95_ms": 65.51
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 4,
+          "top5": 11,
+          "mrr": 0.525,
+          "median_ms": 15.63,
+          "p95_ms": 19.19
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336039_summary",
+            "336039_innings_1",
+            "336028_summary",
+            "734047_summary",
+            "336039_innings_2"
+          ],
+          "ms": 247.582
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "392185_summary",
+            "392234_summary",
+            "1473475_summary",
+            "392185_innings_1",
+            "392181_summary"
+          ],
+          "ms": 17.219
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "419136_summary",
+            "1178403_summary",
+            "548331_summary",
+            "419136_innings_2",
+            "829803_summary"
+          ],
+          "ms": 18.145
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "501251_summary",
+            "501251_innings_1",
+            "501251_innings_2",
+            "501237_summary",
+            "501237_innings_2"
+          ],
+          "ms": 15.313
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "548372_summary",
+            "548372_innings_1",
+            "548372_innings_2",
+            "548327_innings_2",
+            "548356_innings_2"
+          ],
+          "ms": 17.677
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "598036_summary",
+            "598036_innings_2",
+            "598063_innings_2",
+            "598032_innings_1",
+            "598036_innings_1"
+          ],
+          "ms": 15.627
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734019_summary",
+            "734039_summary",
+            "829767_summary",
+            "501223_summary",
+            "598059_summary"
+          ],
+          "ms": 16.988
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "829739_summary",
+            "829739_innings_1",
+            "829739_innings_2",
+            "829761_summary",
+            "829761_innings_2"
+          ],
+          "ms": 15.684
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "980939_innings_1",
+            "980939_summary",
+            "980943_summary",
+            "980965_summary",
+            "980901_summary"
+          ],
+          "ms": 14.693
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1082642_innings_2",
+            "1082642_summary",
+            "1082642_innings_1",
+            "1082599_summary",
+            "1082599_innings_2"
+          ],
+          "ms": 12.617
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "1136588_summary",
+            "1136588_innings_1",
+            "1136588_innings_2",
+            "1136564_summary",
+            "1136564_innings_2"
+          ],
+          "ms": 15.036
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1178417_summary",
+            "1178417_innings_2",
+            "1178397_summary",
+            "1178423_summary",
+            "1178407_summary"
+          ],
+          "ms": 12.04
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "1216527_summary",
+            "1216527_innings_2",
+            "1216527_innings_1",
+            "1216537_innings_1",
+            "1216537_summary"
+          ],
+          "ms": 22.153
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1254079_summary",
+            "1254059_innings_2",
+            "1254079_innings_2",
+            "1254068_summary",
+            "1254059_summary"
+          ],
+          "ms": 9.876
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1304100_summary",
+            "1304082_summary",
+            "1304100_innings_2",
+            "1304074_summary",
+            "1304096_summary"
+          ],
+          "ms": 9.663
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": 3,
+          "retrieved": [
+            "1359536_summary",
+            "1370350_summary",
+            "1359536_innings_1",
+            "1359544_innings_2",
+            "1370350_innings_2"
+          ],
+          "ms": 14.923
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "1426302_innings_2",
+            "1426292_summary",
+            "1426292_innings_2",
+            "1422129_summary",
+            "1426295_innings_1"
+          ],
+          "ms": 11.422
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1473454_summary",
+            "1473461_summary",
+            "1473454_innings_1",
+            "1529278_summary",
+            "1473483_innings_1"
+          ],
+          "ms": 15.238
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1529309_summary",
+            "1529280_summary",
+            "1529309_innings_2",
+            "1529309_innings_1",
+            "1529296_summary"
+          ],
+          "ms": 15.113
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "336012_summary",
+            "336012_innings_2",
+            "336012_innings_1",
+            "335996_innings_2",
+            "336018_innings_1"
+          ],
+          "ms": 15.976
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "392220_summary",
+            "392220_innings_1",
+            "392216_summary",
+            "392220_innings_2",
+            "392205_summary"
+          ],
+          "ms": 15.884
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 5,
+          "retrieved": [
+            "419135_innings_2",
+            "419135_summary",
+            "419106_innings_2",
+            "419106_summary",
+            "419135_innings_1"
+          ],
+          "ms": 16.569
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 5,
+          "retrieved": [
+            "501251_summary",
+            "501237_summary",
+            "501251_innings_2",
+            "501237_innings_2",
+            "501237_innings_1"
+          ],
+          "ms": 19.987
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "548380_summary",
+            "548380_innings_2",
+            "548380_innings_1",
+            "548364_summary",
+            "548316_summary"
+          ],
+          "ms": 11.201
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "598062_summary",
+            "598062_innings_1",
+            "598062_innings_2",
+            "598040_innings_2",
+            "598035_innings_1"
+          ],
+          "ms": 17.965
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734007_summary",
+            "729295_summary",
+            "598056_summary",
+            "734007_innings_1",
+            "980991_summary"
+          ],
+          "ms": 18.912
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": 8,
+          "retrieved": [
+            "829797_summary",
+            "336033_summary",
+            "419137_summary",
+            "829735_summary",
+            "1426299_summary"
+          ],
+          "ms": 16.185
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 3,
+          "retrieved": [
+            "980929_innings_1",
+            "980929_summary",
+            "980929_innings_2",
+            "981017_innings_1",
+            "980967_innings_1"
+          ],
+          "ms": 13.497
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "1082632_summary",
+            "1082640_summary",
+            "1082632_innings_1",
+            "1082640_innings_1",
+            "1082640_innings_2"
+          ],
+          "ms": 16.454
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary",
+            "1136566_summary",
+            "548345_summary",
+            "419111_summary",
+            "1136590_summary"
+          ],
+          "ms": 13.629
+        }
+      ]
+    },
+    "v3": {
+      "name": "BM25 with stemming",
+      "overall": {
+        "questions": 30,
+        "top1": 15,
+        "top5": 25,
+        "mrr": 0.6519,
+        "median_ms": 16.85,
+        "p95_ms": 20.58
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 11,
+          "top5": 16,
+          "mrr": 0.7804,
+          "median_ms": 17.17,
+          "p95_ms": 19.66
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 4,
+          "top5": 9,
+          "mrr": 0.484,
+          "median_ms": 16.78,
+          "p95_ms": 20.86
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336039_summary",
+            "336039_innings_1",
+            "336028_summary",
+            "734047_summary",
+            "336039_innings_2"
+          ],
+          "ms": 10.582
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "392185_summary",
+            "392234_summary",
+            "1473475_summary",
+            "392185_innings_1",
+            "392181_summary"
+          ],
+          "ms": 17.288
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "419136_summary",
+            "1178403_summary",
+            "548331_summary",
+            "419136_innings_2",
+            "419136_innings_1"
+          ],
+          "ms": 18.453
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 8,
+          "retrieved": [
+            "501251_summary",
+            "501251_innings_1",
+            "501237_summary",
+            "501254_innings_2",
+            "501202_innings_1"
+          ],
+          "ms": 16.92
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "548372_summary",
+            "548372_innings_1",
+            "548372_innings_2",
+            "548327_innings_2",
+            "548356_innings_2"
+          ],
+          "ms": 17.173
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "598036_summary",
+            "598036_innings_2",
+            "598063_innings_2",
+            "598032_innings_1",
+            "598036_innings_1"
+          ],
+          "ms": 16.215
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734019_summary",
+            "734039_summary",
+            "734019_innings_2",
+            "734019_innings_1",
+            "548369_summary"
+          ],
+          "ms": 18.854
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "829739_summary",
+            "829739_innings_1",
+            "829739_innings_2",
+            "829761_summary",
+            "829761_innings_2"
+          ],
+          "ms": 15.371
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "980939_innings_1",
+            "980939_summary",
+            "980943_summary",
+            "980901_summary",
+            "980965_summary"
+          ],
+          "ms": 15.264
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1082642_innings_2",
+            "1082642_summary",
+            "1082642_innings_1",
+            "1082599_summary",
+            "1082599_innings_2"
+          ],
+          "ms": 13.52
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "1136588_summary",
+            "1136588_innings_1",
+            "1136588_innings_2",
+            "1136583_innings_1",
+            "1136564_summary"
+          ],
+          "ms": 16.052
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1178417_summary",
+            "1178417_innings_2",
+            "1178397_summary",
+            "1178423_summary",
+            "1178407_summary"
+          ],
+          "ms": 12.528
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "1216527_summary",
+            "1216527_innings_1",
+            "1216527_innings_2",
+            "1216510_innings_1",
+            "1216510_summary"
+          ],
+          "ms": 23.997
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1254079_summary",
+            "1254059_innings_2",
+            "1254079_innings_2",
+            "1254068_summary",
+            "1254059_summary"
+          ],
+          "ms": 9.769
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1304100_summary",
+            "1304082_summary",
+            "1304074_summary",
+            "1304100_innings_2",
+            "1304096_summary"
+          ],
+          "ms": 11.081
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": 3,
+          "retrieved": [
+            "1359536_summary",
+            "1370350_summary",
+            "1359536_innings_1",
+            "1359544_innings_2",
+            "1359525_innings_1"
+          ],
+          "ms": 17.751
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "1426302_innings_2",
+            "1426292_innings_2",
+            "1426295_innings_1",
+            "1422122_innings_2",
+            "1426282_innings_1"
+          ],
+          "ms": 16.376
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1473454_summary",
+            "1473461_summary",
+            "1473454_innings_1",
+            "1529278_summary",
+            "1473483_innings_1"
+          ],
+          "ms": 16.445
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1529309_summary",
+            "1529280_summary",
+            "1529309_innings_2",
+            "1529309_innings_1",
+            "1529296_summary"
+          ],
+          "ms": 16.781
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "336012_summary",
+            "336012_innings_2",
+            "336012_innings_1",
+            "335996_innings_2",
+            "335996_summary"
+          ],
+          "ms": 18.321
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "392220_summary",
+            "392216_summary",
+            "392220_innings_1",
+            "392220_innings_2",
+            "392205_summary"
+          ],
+          "ms": 17.291
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 6,
+          "retrieved": [
+            "419135_innings_2",
+            "419135_summary",
+            "419106_innings_2",
+            "548335_innings_2",
+            "419106_summary"
+          ],
+          "ms": 17.857
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 10,
+          "retrieved": [
+            "501251_summary",
+            "501260_summary",
+            "501237_summary",
+            "501251_innings_2",
+            "501202_summary"
+          ],
+          "ms": 21.766
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "548380_summary",
+            "548380_innings_2",
+            "548380_innings_1",
+            "548364_summary",
+            "548316_summary"
+          ],
+          "ms": 14.38
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "598062_summary",
+            "598062_innings_1",
+            "598062_innings_2",
+            "598040_innings_2",
+            "598035_innings_1"
+          ],
+          "ms": 18.571
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734007_summary",
+            "729295_summary",
+            "598056_summary",
+            "734007_innings_1",
+            "980991_summary"
+          ],
+          "ms": 19.134
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "829797_summary",
+            "829779_summary",
+            "336033_summary",
+            "419137_summary",
+            "829789_summary"
+          ],
+          "ms": 17.718
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 3,
+          "retrieved": [
+            "980929_innings_1",
+            "980929_summary",
+            "980929_innings_2",
+            "981017_innings_1",
+            "980967_innings_1"
+          ],
+          "ms": 14.299
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "1082632_summary",
+            "1082640_summary",
+            "1082632_innings_1",
+            "1082640_innings_1",
+            "1082640_innings_2"
+          ],
+          "ms": 18.765
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary",
+            "1136566_summary",
+            "1136590_summary",
+            "548345_summary",
+            "1136605_summary"
+          ],
+          "ms": 16.25
+        }
+      ]
+    },
+    "v4": {
+      "name": "Dense embeddings",
+      "overall": {
+        "questions": 30,
+        "top1": 4,
+        "top5": 14,
+        "mrr": 0.275,
+        "median_ms": 135.65,
+        "p95_ms": 344.41
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 2,
+          "top5": 9,
+          "mrr": 0.286,
+          "median_ms": 137.41,
+          "p95_ms": 378.36
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 2,
+          "top5": 5,
+          "mrr": 0.2607,
+          "median_ms": 134.01,
+          "p95_ms": 323.51
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "335983_innings_1",
+            "336039_summary",
+            "336039_innings_1",
+            "419121_innings_1",
+            "335983_summary"
+          ],
+          "ms": 79.661
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "419165_summary",
+            "392202_summary",
+            "392181_summary",
+            "392206_summary",
+            "419125_summary"
+          ],
+          "ms": 157.976
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 8,
+          "retrieved": [
+            "419112_innings_2",
+            "501244_innings_1",
+            "419112_innings_1",
+            "548331_innings_2",
+            "1529304_summary"
+          ],
+          "ms": 177.919
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "501237_summary",
+            "501251_innings_2",
+            "501251_summary",
+            "598066_innings_2",
+            "501237_innings_2"
+          ],
+          "ms": 116.431
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 9,
+          "retrieved": [
+            "548342_innings_1",
+            "548325_innings_2",
+            "548325_innings_1",
+            "548380_innings_2",
+            "548307_innings_2"
+          ],
+          "ms": 44.362
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "734011_innings_1",
+            "598001_innings_1",
+            "598036_innings_2",
+            "1527682_innings_1",
+            "335984_innings_1"
+          ],
+          "ms": 35.534
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 3,
+          "retrieved": [
+            "829767_summary",
+            "980913_summary",
+            "734019_summary",
+            "598059_summary",
+            "548374_summary"
+          ],
+          "ms": 73.156
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "980951_innings_2",
+            "729289_innings_2",
+            "980951_summary",
+            "548307_innings_2",
+            "1136573_innings_2"
+          ],
+          "ms": 39.59
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 7,
+          "retrieved": [
+            "981005_summary",
+            "980931_summary",
+            "980997_summary",
+            "980957_summary",
+            "980901_summary"
+          ],
+          "ms": 75.064
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 5,
+          "retrieved": [
+            "1082599_innings_1",
+            "980997_innings_1",
+            "1082642_innings_1",
+            "980965_innings_1",
+            "1082642_innings_2"
+          ],
+          "ms": 59.244
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "1136564_innings_2",
+            "1178420_innings_1",
+            "1473439_innings_1",
+            "1359526_innings_2",
+            "1529279_innings_2"
+          ],
+          "ms": 72.773
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": null,
+          "retrieved": [
+            "1136568_innings_1",
+            "1136568_summary",
+            "1178412_innings_1",
+            "1178403_innings_1",
+            "1178417_innings_2"
+          ],
+          "ms": 81.864
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1216527_innings_2",
+            "1216537_innings_2",
+            "1254061_innings_2",
+            "1136598_innings_1",
+            "1473497_innings_2"
+          ],
+          "ms": 280.477
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": null,
+          "retrieved": [
+            "1254082_summary",
+            "1359502_summary",
+            "1254092_summary",
+            "1254070_summary",
+            "1254112_summary"
+          ],
+          "ms": 137.413
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "1216495_innings_2",
+            "1216524_innings_1",
+            "1216532_innings_1",
+            "1426293_innings_1",
+            "1254105_innings_1"
+          ],
+          "ms": 134.008
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": null,
+          "retrieved": [
+            "1359509_innings_1",
+            "1529299_innings_1",
+            "1426290_innings_1",
+            "1370352_innings_1",
+            "1473463_innings_1"
+          ],
+          "ms": 162.206
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "1359477_innings_1",
+            "1473456_innings_1",
+            "1359542_innings_1",
+            "1529275_summary",
+            "1473507_innings_1"
+          ],
+          "ms": 388.058
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 5,
+          "retrieved": [
+            "1529278_summary",
+            "1485779_summary",
+            "1473469_summary",
+            "1529286_summary",
+            "1473454_summary"
+          ],
+          "ms": 727.53
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 9,
+          "retrieved": [
+            "1370350_summary",
+            "1422125_summary",
+            "1529280_summary",
+            "1370353_summary",
+            "1304075_summary"
+          ],
+          "ms": 197.509
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": null,
+          "retrieved": [
+            "1473487_innings_1",
+            "1426263_innings_2",
+            "1304064_innings_1",
+            "336021_innings_2",
+            "336004_innings_1"
+          ],
+          "ms": 244.746
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "419126_summary",
+            "392220_summary",
+            "419141_summary",
+            "335990_summary",
+            "392205_summary"
+          ],
+          "ms": 140.483
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 9,
+          "retrieved": [
+            "548335_innings_2",
+            "501239_innings_1",
+            "501203_innings_2",
+            "419106_innings_1",
+            "419135_innings_2"
+          ],
+          "ms": 115.356
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "501237_innings_1",
+            "548334_innings_1",
+            "548339_innings_2",
+            "501231_innings_1",
+            "598066_innings_2"
+          ],
+          "ms": 53.57
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "548374_summary",
+            "501253_innings_2",
+            "548380_summary",
+            "548364_summary",
+            "548316_summary"
+          ],
+          "ms": 137.287
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": null,
+          "retrieved": [
+            "598049_summary",
+            "598001_innings_2",
+            "598024_summary",
+            "734011_summary",
+            "548345_innings_1"
+          ],
+          "ms": 171.896
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 4,
+          "retrieved": [
+            "598021_summary",
+            "829799_summary",
+            "980935_summary",
+            "734007_summary",
+            "729295_summary"
+          ],
+          "ms": 122.93
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "1426299_summary",
+            "1359491_summary",
+            "829797_summary",
+            "336033_summary",
+            "598026_summary"
+          ],
+          "ms": 170.222
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "981017_summary",
+            "980929_innings_2",
+            "981017_innings_2",
+            "1082596_innings_1",
+            "980967_summary"
+          ],
+          "ms": 291.067
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1082632_innings_1",
+            "980945_innings_1",
+            "1082632_summary",
+            "1082640_innings_1",
+            "1082640_summary"
+          ],
+          "ms": 119.786
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary",
+            "1136566_summary",
+            "829777_summary",
+            "1136605_summary",
+            "598049_summary"
+          ],
+          "ms": 171.532
+        }
+      ]
+    },
+    "v5": {
+      "name": "Hybrid BM25 and embeddings",
+      "overall": {
+        "questions": 30,
+        "top1": 14,
+        "top5": 28,
+        "mrr": 0.6272,
+        "median_ms": 155.63,
+        "p95_ms": 253.49
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 11,
+          "top5": 17,
+          "mrr": 0.7794,
+          "median_ms": 139.83,
+          "p95_ms": 183.99
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 3,
+          "top5": 11,
+          "mrr": 0.4282,
+          "median_ms": 175.22,
+          "p95_ms": 310.25
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336039_summary",
+            "336039_innings_1",
+            "335983_summary",
+            "336039_innings_2",
+            "336013_summary"
+          ],
+          "ms": 141.666
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": 5,
+          "retrieved": [
+            "392202_summary",
+            "392181_summary",
+            "419165_summary",
+            "392234_summary",
+            "392185_summary"
+          ],
+          "ms": 175.221
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "419136_innings_2",
+            "548331_innings_2",
+            "419112_innings_1",
+            "419112_summary",
+            "419112_innings_2"
+          ],
+          "ms": 128.348
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 4,
+          "retrieved": [
+            "501237_summary",
+            "501251_summary",
+            "501251_innings_1",
+            "501251_innings_2",
+            "501237_innings_2"
+          ],
+          "ms": 157.039
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "548372_innings_1",
+            "548372_summary",
+            "548345_innings_1",
+            "548380_innings_2",
+            "548372_innings_2"
+          ],
+          "ms": 166.201
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "598036_innings_2",
+            "598001_innings_1",
+            "598026_innings_1",
+            "598063_innings_2",
+            "598023_innings_1"
+          ],
+          "ms": 207.169
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734019_summary",
+            "829767_summary",
+            "734039_summary",
+            "980913_summary",
+            "598059_summary"
+          ],
+          "ms": 119.016
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "829739_innings_1",
+            "829739_summary",
+            "829739_innings_2",
+            "980951_summary",
+            "829761_innings_2"
+          ],
+          "ms": 196.859
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "980931_summary",
+            "980939_summary",
+            "980901_summary",
+            "980997_summary",
+            "980939_innings_1"
+          ],
+          "ms": 144.36
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1082642_innings_2",
+            "1082642_innings_1",
+            "1082599_innings_1",
+            "1082599_innings_2",
+            "980965_innings_2"
+          ],
+          "ms": 139.834
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "1136564_innings_2",
+            "1136588_innings_1",
+            "1175363_innings_2",
+            "598032_innings_1",
+            "1136583_innings_1"
+          ],
+          "ms": 161.755
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": 4,
+          "retrieved": [
+            "1178417_innings_2",
+            "1136568_summary",
+            "1178412_innings_1",
+            "1178417_summary",
+            "829785_summary"
+          ],
+          "ms": 79.407
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1216527_innings_2",
+            "1216537_innings_2",
+            "1216496_innings_1",
+            "1216527_summary",
+            "1254111_innings_1"
+          ],
+          "ms": 151.682
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": 4,
+          "retrieved": [
+            "1254082_summary",
+            "1254070_summary",
+            "1254112_summary",
+            "1254079_summary",
+            "1254092_summary"
+          ],
+          "ms": 154.215
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": 4,
+          "retrieved": [
+            "1304096_innings_2",
+            "1304086_innings_1",
+            "1216495_innings_2",
+            "1304100_summary",
+            "1216524_innings_1"
+          ],
+          "ms": 166.608
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1359536_innings_1",
+            "1370352_innings_1",
+            "1359509_innings_1",
+            "1370353_innings_1",
+            "1359525_innings_1"
+          ],
+          "ms": 182.573
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "1426292_innings_2",
+            "1422129_summary",
+            "1422129_innings_1",
+            "1426264_innings_1",
+            "1426305_innings_1"
+          ],
+          "ms": 144.494
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "1529278_summary",
+            "1473454_summary",
+            "1529286_summary",
+            "1473469_summary",
+            "1485779_summary"
+          ],
+          "ms": 189.636
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "1529280_summary",
+            "1370350_summary",
+            "1529309_summary",
+            "1304108_summary",
+            "1370353_summary"
+          ],
+          "ms": 86.282
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "335985_innings_1",
+            "336012_innings_2",
+            "1175362_innings_1",
+            "336018_innings_2",
+            "1473487_innings_1"
+          ],
+          "ms": 166.231
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "392220_summary",
+            "419126_summary",
+            "392205_summary",
+            "419141_summary",
+            "392216_summary"
+          ],
+          "ms": 119.605
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 5,
+          "retrieved": [
+            "548335_innings_2",
+            "419135_innings_2",
+            "501203_innings_2",
+            "419106_innings_1",
+            "419135_innings_1"
+          ],
+          "ms": 209.584
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "501237_innings_1",
+            "501251_innings_2",
+            "501237_innings_2",
+            "501251_summary",
+            "501260_summary"
+          ],
+          "ms": 139.021
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "548380_summary",
+            "548364_summary",
+            "548374_summary",
+            "548380_innings_2",
+            "548316_summary"
+          ],
+          "ms": 289.406
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": 4,
+          "retrieved": [
+            "598049_summary",
+            "598062_innings_2",
+            "598024_summary",
+            "598062_summary",
+            "598001_innings_2"
+          ],
+          "ms": 165.771
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734007_summary",
+            "729295_summary",
+            "829799_summary",
+            "598056_summary",
+            "598021_summary"
+          ],
+          "ms": 134.777
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "829797_summary",
+            "336033_summary",
+            "1426299_summary",
+            "419137_summary",
+            "1359491_summary"
+          ],
+          "ms": 186.251
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980929_innings_2",
+            "980967_innings_1",
+            "981017_summary",
+            "980929_summary",
+            "981017_innings_1"
+          ],
+          "ms": 127.906
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "1082632_summary",
+            "1082632_innings_1",
+            "1082640_summary",
+            "1082640_innings_1",
+            "1082640_innings_2"
+          ],
+          "ms": 341.524
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary",
+            "1136566_summary",
+            "1136605_summary",
+            "829777_summary",
+            "1136615_summary"
+          ],
+          "ms": 134.065
+        }
+      ]
+    },
+    "v6": {
+      "name": "Hybrid with reranking",
+      "overall": {
+        "questions": 30,
+        "top1": 13,
+        "top5": 28,
+        "mrr": 0.6539,
+        "median_ms": 316.66,
+        "p95_ms": 1178.58
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 10,
+          "top5": 17,
+          "mrr": 0.7843,
+          "median_ms": 314.67,
+          "p95_ms": 841.48
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 3,
+          "top5": 11,
+          "mrr": 0.4833,
+          "median_ms": 318.34,
+          "p95_ms": 1263.42
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336039_summary",
+            "336039_innings_1",
+            "336039_innings_2",
+            "336028_summary",
+            "336013_summary"
+          ],
+          "ms": 364.007
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "392185_summary",
+            "419155_summary",
+            "392206_summary",
+            "419142_summary",
+            "419165_summary"
+          ],
+          "ms": 314.986
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "419136_summary",
+            "419136_innings_2",
+            "1178403_innings_2",
+            "548331_innings_2",
+            "598064_innings_1"
+          ],
+          "ms": 343.95
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "501251_innings_1",
+            "501251_innings_2",
+            "501237_innings_2",
+            "501251_summary",
+            "501202_innings_1"
+          ],
+          "ms": 444.158
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "548372_summary",
+            "548372_innings_1",
+            "548372_innings_2",
+            "548380_innings_2",
+            "548378_innings_2"
+          ],
+          "ms": 396.696
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "598023_innings_1",
+            "598036_innings_2",
+            "598026_innings_1",
+            "598032_innings_2",
+            "598001_innings_1"
+          ],
+          "ms": 526.72
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734019_summary",
+            "1136582_summary",
+            "829767_summary",
+            "501223_summary",
+            "980913_summary"
+          ],
+          "ms": 725.879
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "829739_innings_1",
+            "829739_innings_2",
+            "829761_innings_2",
+            "729289_innings_2",
+            "829761_innings_1"
+          ],
+          "ms": 295.699
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "980931_summary",
+            "980939_summary",
+            "980997_summary",
+            "980965_summary",
+            "981005_summary"
+          ],
+          "ms": 240.779
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "1082642_innings_1",
+            "1082642_innings_2",
+            "980997_innings_1",
+            "980965_innings_1",
+            "1082599_innings_1"
+          ],
+          "ms": 213.859
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "1136564_innings_2",
+            "1136588_innings_1",
+            "1136585_innings_1",
+            "1136583_innings_1",
+            "1175363_innings_2"
+          ],
+          "ms": 368.858
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1178417_summary",
+            "1136568_summary",
+            "1178417_innings_2",
+            "829785_summary",
+            "598045_summary"
+          ],
+          "ms": 284.137
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 2,
+          "retrieved": [
+            "1216527_summary",
+            "1216527_innings_2",
+            "1216527_innings_1",
+            "1216537_innings_2",
+            "1216496_innings_1"
+          ],
+          "ms": 262.993
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1254079_summary",
+            "1254068_summary",
+            "1254082_summary",
+            "1254059_summary",
+            "1254070_summary"
+          ],
+          "ms": 264.214
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1304100_innings_2",
+            "1426293_innings_1",
+            "1304096_innings_2",
+            "1304086_innings_1",
+            "1304100_summary"
+          ],
+          "ms": 1620.385
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "1370350_innings_2",
+            "1359536_innings_1",
+            "1359531_innings_2",
+            "1359522_innings_2",
+            "1370353_innings_1"
+          ],
+          "ms": 1303.868
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "1426282_innings_1",
+            "1426264_innings_1",
+            "1426292_innings_2",
+            "1422129_innings_1",
+            "1426272_innings_2"
+          ],
+          "ms": 1025.447
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1473454_summary",
+            "1529278_summary",
+            "1473461_summary",
+            "1473469_summary",
+            "1473485_summary"
+          ],
+          "ms": 175.994
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1529309_summary",
+            "1370350_summary",
+            "1529280_summary",
+            "1370353_summary",
+            "1422125_summary"
+          ],
+          "ms": 318.336
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "336012_innings_1",
+            "336012_innings_2",
+            "335996_innings_2",
+            "335985_innings_1",
+            "336018_innings_2"
+          ],
+          "ms": 356.742
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "392220_summary",
+            "419126_summary",
+            "336011_summary",
+            "392205_summary",
+            "335990_summary"
+          ],
+          "ms": 255.92
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 5,
+          "retrieved": [
+            "501203_innings_2",
+            "548335_innings_2",
+            "419135_innings_2",
+            "501239_innings_2",
+            "419135_innings_1"
+          ],
+          "ms": 371.563
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 3,
+          "retrieved": [
+            "501237_innings_2",
+            "501251_innings_2",
+            "501237_innings_1",
+            "501237_summary",
+            "501251_summary"
+          ],
+          "ms": 336.802
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 3,
+          "retrieved": [
+            "548380_innings_2",
+            "548364_innings_1",
+            "548380_summary",
+            "548364_summary",
+            "548369_innings_2"
+          ],
+          "ms": 289.629
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "598062_summary",
+            "598028_summary",
+            "598028_innings_2",
+            "598049_summary",
+            "598024_summary"
+          ],
+          "ms": 462.023
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734007_summary",
+            "729295_summary",
+            "1082609_summary",
+            "1178423_summary",
+            "980991_summary"
+          ],
+          "ms": 314.67
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": null,
+          "retrieved": [
+            "829797_innings_1",
+            "829797_summary",
+            "419137_summary",
+            "336033_summary",
+            "1175367_summary"
+          ],
+          "ms": 263.844
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 2,
+          "retrieved": [
+            "980967_innings_1",
+            "980929_innings_2",
+            "981017_innings_1",
+            "980929_innings_1",
+            "981017_innings_2"
+          ],
+          "ms": 263.159
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 4,
+          "retrieved": [
+            "1082632_summary",
+            "1082640_summary",
+            "980961_summary",
+            "1082632_innings_1",
+            "1082640_innings_2"
+          ],
+          "ms": 259.035
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary",
+            "1136566_summary",
+            "829777_summary",
+            "598049_summary",
+            "1136566_innings_2"
+          ],
+          "ms": 220.479
+        }
+      ]
+    },
+    "v7": {
+      "name": "Filtered hybrid with reranking",
+      "overall": {
+        "questions": 30,
+        "top1": 30,
+        "top5": 30,
+        "mrr": 1.0,
+        "median_ms": 193.29,
+        "p95_ms": 265.64
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 17,
+          "top5": 17,
+          "mrr": 1.0,
+          "median_ms": 195.14,
+          "p95_ms": 299.67
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 13,
+          "top5": 13,
+          "mrr": 1.0,
+          "median_ms": 184.23,
+          "p95_ms": 247.85
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336039_summary"
+          ],
+          "ms": 195.141
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "392185_summary"
+          ],
+          "ms": 155.67
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "419136_summary"
+          ],
+          "ms": 185.093
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "501251_innings_2",
+            "501251_innings_1"
+          ],
+          "ms": 207.257
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "548372_innings_1",
+            "548372_innings_2"
+          ],
+          "ms": 180.83
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "598036_innings_2",
+            "598036_innings_1"
+          ],
+          "ms": 200.882
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734019_summary"
+          ],
+          "ms": 174.087
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "829739_innings_2",
+            "829739_innings_1"
+          ],
+          "ms": 171.469
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980939_summary"
+          ],
+          "ms": 146.347
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1082642_innings_2",
+            "1082642_innings_1"
+          ],
+          "ms": 273.862
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1136588_innings_1",
+            "1136588_innings_2"
+          ],
+          "ms": 184.228
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1178417_summary",
+            "1178417_innings_2",
+            "1178417_innings_1"
+          ],
+          "ms": 402.881
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1216527_innings_2",
+            "1216527_innings_1"
+          ],
+          "ms": 255.582
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1254079_summary"
+          ],
+          "ms": 210.221
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1304100_innings_2",
+            "1304100_innings_1"
+          ],
+          "ms": 180.315
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1359536_innings_1",
+            "1359536_innings_2"
+          ],
+          "ms": 243.234
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1426292_innings_1",
+            "1426292_innings_2"
+          ],
+          "ms": 60.664
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1473454_summary"
+          ],
+          "ms": 145.075
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1529309_summary"
+          ],
+          "ms": 105.415
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336012_innings_2",
+            "336012_innings_1"
+          ],
+          "ms": 209.473
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "392220_summary"
+          ],
+          "ms": 191.434
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "419135_innings_1",
+            "419135_innings_2"
+          ],
+          "ms": 161.874
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "501237_innings_1",
+            "501237_innings_2"
+          ],
+          "ms": 150.886
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "548380_innings_1",
+            "548380_innings_2"
+          ],
+          "ms": 238.608
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "598062_summary"
+          ],
+          "ms": 203.25
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734007_summary"
+          ],
+          "ms": 104.764
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "829797_innings_2",
+            "829797_innings_1"
+          ],
+          "ms": 205.331
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980929_innings_2",
+            "980929_innings_1"
+          ],
+          "ms": 220.457
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1082632_innings_1",
+            "1082632_innings_2"
+          ],
+          "ms": 242.698
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary"
+          ],
+          "ms": 233.902
+        }
+      ]
+    },
+    "v8": {
+      "name": "Filtered search with generated answer",
+      "overall": {
+        "questions": 30,
+        "top1": 30,
+        "top5": 30,
+        "mrr": 1.0,
+        "median_ms": 208.6,
+        "p95_ms": 271.75
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 17,
+          "top5": 17,
+          "mrr": 1.0,
+          "median_ms": 216.26,
+          "p95_ms": 282.7
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 13,
+          "top5": 13,
+          "mrr": 1.0,
+          "median_ms": 196.98,
+          "p95_ms": 254.18
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336039_summary"
+          ],
+          "ms": 68.16
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "392185_summary"
+          ],
+          "ms": 161.238
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "419136_summary"
+          ],
+          "ms": 201.141
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "501251_innings_2",
+            "501251_innings_1"
+          ],
+          "ms": 196.984
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "548372_innings_1",
+            "548372_innings_2"
+          ],
+          "ms": 251.156
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "598036_innings_2",
+            "598036_innings_1"
+          ],
+          "ms": 235.886
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734019_summary"
+          ],
+          "ms": 184.939
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "829739_innings_2",
+            "829739_innings_1"
+          ],
+          "ms": 171.466
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980939_summary"
+          ],
+          "ms": 236.68
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1082642_innings_2",
+            "1082642_innings_1"
+          ],
+          "ms": 279.275
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1136588_innings_1",
+            "1136588_innings_2"
+          ],
+          "ms": 262.548
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1178417_summary",
+            "1178417_innings_2",
+            "1178417_innings_1"
+          ],
+          "ms": 232.587
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1216527_innings_2",
+            "1216527_innings_1"
+          ],
+          "ms": 158.686
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1254079_summary"
+          ],
+          "ms": 225.993
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1304100_innings_2",
+            "1304100_innings_1"
+          ],
+          "ms": 242.233
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1359536_innings_1",
+            "1359536_innings_2"
+          ],
+          "ms": 260.628
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1426292_innings_1",
+            "1426292_innings_2"
+          ],
+          "ms": 90.524
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1473454_summary"
+          ],
+          "ms": 158.31
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1529309_summary"
+          ],
+          "ms": 205.122
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336012_innings_2",
+            "336012_innings_1"
+          ],
+          "ms": 296.406
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "392220_summary"
+          ],
+          "ms": 121.292
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "419135_innings_1",
+            "419135_innings_2"
+          ],
+          "ms": 144.687
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "501237_innings_1",
+            "501237_innings_2"
+          ],
+          "ms": 107.099
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "548380_innings_1",
+            "548380_innings_2"
+          ],
+          "ms": 248.596
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "598062_summary"
+          ],
+          "ms": 167.719
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734007_summary"
+          ],
+          "ms": 216.262
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "829797_innings_2",
+            "829797_innings_1"
+          ],
+          "ms": 242.811
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980929_innings_2",
+            "980929_innings_1"
+          ],
+          "ms": 212.08
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1082632_innings_1",
+            "1082632_innings_2"
+          ],
+          "ms": 161.095
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary"
+          ],
+          "ms": 253.92
+        }
+      ]
+    },
+    "v9": {
+      "name": "Cricket query expansion",
+      "overall": {
+        "questions": 30,
+        "top1": 30,
+        "top5": 30,
+        "mrr": 1.0,
+        "median_ms": 183.39,
+        "p95_ms": 247.06
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 17,
+          "top5": 17,
+          "mrr": 1.0,
+          "median_ms": 183.58,
+          "p95_ms": 254.19
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 13,
+          "top5": 13,
+          "mrr": 1.0,
+          "median_ms": 183.21,
+          "p95_ms": 238.68
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336039_summary"
+          ],
+          "ms": 183.577
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "392185_summary"
+          ],
+          "ms": 150.027
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "419136_summary"
+          ],
+          "ms": 204.191
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "501251_innings_2",
+            "501251_innings_1"
+          ],
+          "ms": 198.044
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "548372_innings_1",
+            "548372_innings_2"
+          ],
+          "ms": 270.337
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "598036_innings_2",
+            "598036_innings_1"
+          ],
+          "ms": 194.512
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734019_summary"
+          ],
+          "ms": 129.413
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "829739_innings_2",
+            "829739_innings_1"
+          ],
+          "ms": 148.109
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980939_summary"
+          ],
+          "ms": 127.246
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1082642_innings_2",
+            "1082642_innings_1"
+          ],
+          "ms": 243.279
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1136588_innings_1",
+            "1136588_innings_2"
+          ],
+          "ms": 211.974
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1178417_summary",
+            "1178417_innings_2",
+            "1178417_innings_1"
+          ],
+          "ms": 238.217
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1216527_innings_2",
+            "1216527_innings_1"
+          ],
+          "ms": 183.572
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1254079_summary"
+          ],
+          "ms": 226.41
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1304100_innings_2",
+            "1304100_innings_1"
+          ],
+          "ms": 183.21
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1359536_innings_1",
+            "1359536_innings_2"
+          ],
+          "ms": 120.314
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1426292_innings_1",
+            "1426292_innings_2"
+          ],
+          "ms": 237.742
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1473454_summary"
+          ],
+          "ms": 214.64
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1529309_summary"
+          ],
+          "ms": 114.174
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336012_innings_2",
+            "336012_innings_1"
+          ],
+          "ms": 99.715
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "392220_summary"
+          ],
+          "ms": 87.195
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "419135_innings_1",
+            "419135_innings_2"
+          ],
+          "ms": 137.991
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "501237_innings_1",
+            "501237_innings_2"
+          ],
+          "ms": 203.894
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "548380_innings_1",
+            "548380_innings_2"
+          ],
+          "ms": 101.861
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "598062_summary"
+          ],
+          "ms": 71.993
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734007_summary"
+          ],
+          "ms": 182.593
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "829797_innings_2",
+            "829797_innings_1"
+          ],
+          "ms": 240.084
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980929_innings_2",
+            "980929_innings_1"
+          ],
+          "ms": 250.15
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1082632_innings_1",
+            "1082632_innings_2"
+          ],
+          "ms": 165.821
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary"
+          ],
+          "ms": 168.488
+        }
+      ]
+    },
+    "v10": {
+      "name": "Evidence check and query rewrite",
+      "overall": {
+        "questions": 30,
+        "top1": 30,
+        "top5": 30,
+        "mrr": 1.0,
+        "median_ms": 176.94,
+        "p95_ms": 252.82
+      },
+      "groups": {
+        "natural": {
+          "questions": 17,
+          "top1": 17,
+          "top5": 17,
+          "mrr": 1.0,
+          "median_ms": 161.57,
+          "p95_ms": 205.48
+        },
+        "typo": {
+          "questions": 13,
+          "top1": 13,
+          "top5": 13,
+          "mrr": 1.0,
+          "median_ms": 184.31,
+          "p95_ms": 267.11
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336039_summary"
+          ],
+          "ms": 185.626
+        },
+        {
+          "id": "H002",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "392185_summary"
+          ],
+          "ms": 77.094
+        },
+        {
+          "id": "H003",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "419136_summary"
+          ],
+          "ms": 198.108
+        },
+        {
+          "id": "H004",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "501251_innings_2",
+            "501251_innings_1"
+          ],
+          "ms": 168.031
+        },
+        {
+          "id": "H005",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "548372_innings_1",
+            "548372_innings_2"
+          ],
+          "ms": 216.059
+        },
+        {
+          "id": "H006",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "598036_innings_2",
+            "598036_innings_1"
+          ],
+          "ms": 207.297
+        },
+        {
+          "id": "H007",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734019_summary"
+          ],
+          "ms": 113.077
+        },
+        {
+          "id": "H008",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "829739_innings_2",
+            "829739_innings_1"
+          ],
+          "ms": 275.388
+        },
+        {
+          "id": "H009",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980939_summary"
+          ],
+          "ms": 160.125
+        },
+        {
+          "id": "H010",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1082642_innings_2",
+            "1082642_innings_1"
+          ],
+          "ms": 133.049
+        },
+        {
+          "id": "H011",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1136588_innings_1",
+            "1136588_innings_2"
+          ],
+          "ms": 216.174
+        },
+        {
+          "id": "H012",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1178417_summary",
+            "1178417_innings_2",
+            "1178417_innings_1"
+          ],
+          "ms": 194.686
+        },
+        {
+          "id": "H013",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1216527_innings_2",
+            "1216527_innings_1"
+          ],
+          "ms": 175.063
+        },
+        {
+          "id": "H014",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1254079_summary"
+          ],
+          "ms": 164.014
+        },
+        {
+          "id": "H015",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1304100_innings_2",
+            "1304100_innings_1"
+          ],
+          "ms": 180.589
+        },
+        {
+          "id": "H016",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1359536_innings_1",
+            "1359536_innings_2"
+          ],
+          "ms": 202.832
+        },
+        {
+          "id": "H017",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1426292_innings_1",
+            "1426292_innings_2"
+          ],
+          "ms": 184.306
+        },
+        {
+          "id": "H018",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1473454_summary"
+          ],
+          "ms": 157.506
+        },
+        {
+          "id": "H019",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1529309_summary"
+          ],
+          "ms": 210.938
+        },
+        {
+          "id": "H020",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "336012_innings_2",
+            "336012_innings_1"
+          ],
+          "ms": 182.75
+        },
+        {
+          "id": "H021",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "392220_summary"
+          ],
+          "ms": 75.36
+        },
+        {
+          "id": "H022",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "419135_innings_1",
+            "419135_innings_2"
+          ],
+          "ms": 92.16
+        },
+        {
+          "id": "H023",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "501237_innings_1",
+            "501237_innings_2"
+          ],
+          "ms": 138.777
+        },
+        {
+          "id": "H024",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "548380_innings_1",
+            "548380_innings_2"
+          ],
+          "ms": 242.097
+        },
+        {
+          "id": "H025",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "598062_summary"
+          ],
+          "ms": 98.394
+        },
+        {
+          "id": "H026",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "734007_summary"
+          ],
+          "ms": 178.818
+        },
+        {
+          "id": "H027",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "829797_innings_2",
+            "829797_innings_1"
+          ],
+          "ms": 261.591
+        },
+        {
+          "id": "H028",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "980929_innings_2",
+            "980929_innings_1"
+          ],
+          "ms": 161.574
+        },
+        {
+          "id": "H029",
+          "category": "typo",
+          "rank": 1,
+          "retrieved": [
+            "1082632_innings_1",
+            "1082632_innings_2"
+          ],
+          "ms": 164.239
+        },
+        {
+          "id": "H030",
+          "category": "natural",
+          "rank": 1,
+          "retrieved": [
+            "1136592_summary"
+          ],
+          "ms": 151.589
+        }
+      ]
+    }
+  },
+  "answers": {
+    "v1": {
+      "correct": 27,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 16,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 11,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "RG Sharma was the player of the match.",
+          "correct": false
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 184 for 4.",
+          "correct": true
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "CH Gayle top-scored with 128 runs.",
+          "correct": true
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 45 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+          "correct": true
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were CB Gaffaney and A Nand Kishore, and the match referee was Chinmay Sharma.",
+          "correct": true
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 15 fours and 2 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 17 runs.",
+          "correct": true
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 1 run.",
+          "correct": true
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad were all out for 125.",
+          "correct": true
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "B Kumar was the top wicket-taker against Gujarat Titans with 5 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders scored 58 for 2 in the powerplay (the first 6 overs).",
+          "correct": false
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 10 fours and 6 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+          "correct": true
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SC Ganguly top-scored with 88 runs.",
+          "correct": true
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "39 dot balls were bowled against Mumbai Indians in total.",
+          "correct": false
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 222 for 5.",
+          "correct": true
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bat first.",
+          "correct": true
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "WP Saha was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals received 6 extras (wides 2, no-balls 2, byes 0, leg-byes 2).",
+          "correct": true
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    },
+    "v2": {
+      "correct": 27,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 16,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 11,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "M Muralitharan was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 184 for 4.",
+          "correct": true
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "CH Gayle top-scored with 128 runs.",
+          "correct": true
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 45 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+          "correct": true
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were CB Gaffaney and A Nand Kishore, and the match referee was Chinmay Sharma.",
+          "correct": true
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 15 fours and 2 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 17 runs.",
+          "correct": true
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 1 run.",
+          "correct": true
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad were all out for 125.",
+          "correct": true
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "B Kumar was the top wicket-taker against Gujarat Titans with 5 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 10 fours and 6 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+          "correct": true
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SC Ganguly top-scored with 88 runs.",
+          "correct": true
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "39 dot balls were bowled against Mumbai Indians in total.",
+          "correct": false
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 222 for 5.",
+          "correct": true
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bat first.",
+          "correct": true
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "WP Saha was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    },
+    "v3": {
+      "correct": 26,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 16,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 10,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "M Muralitharan was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 184 for 4.",
+          "correct": true
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "CH Gayle top-scored with 128 runs.",
+          "correct": true
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 45 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+          "correct": true
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were CB Gaffaney and A Nand Kishore, and the match referee was Chinmay Sharma.",
+          "correct": true
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 15 fours and 2 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 17 runs.",
+          "correct": true
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 1 run.",
+          "correct": true
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad were all out for 125.",
+          "correct": true
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "B Kumar was the top wicket-taker against Gujarat Titans with 5 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 10 fours and 6 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+          "correct": true
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "G Gambhir and MK Tiwary were the joint top scorers with 30 runs each.",
+          "correct": false
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "39 dot balls were bowled against Mumbai Indians in total.",
+          "correct": false
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 222 for 5.",
+          "correct": true
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bat first.",
+          "correct": true
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "WP Saha was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    },
+    "v4": {
+      "correct": 7,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 5,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 2,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SK Raina was the player of the match.",
+          "correct": false
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 204 for 2.",
+          "correct": false
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "PP Chawla and RJ Harris were the joint top wicket-takers against Mumbai Indians with 2 wickets each.",
+          "correct": false
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 52 for 1 in the powerplay (the first 6 overs).",
+          "correct": false
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won the toss and chose to bowl first.",
+          "correct": false
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 13 extras (wides 4, no-balls 6, byes 0, leg-byes 3).",
+          "correct": false
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were HDPK Dharmasena and Nitin Menon, and the match referee was RS Madugalle.",
+          "correct": false
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 12 fours and 1 six.",
+          "correct": false
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 4 wickets.",
+          "correct": false
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Capitals won by 7 wickets.",
+          "correct": false
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad scored 219 for 2.",
+          "correct": false
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "PP Chawla was the top wicket-taker against Gujarat Titans with 2 wickets.",
+          "correct": false
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": false
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Gujarat Titans won the toss and chose to bowl first.",
+          "correct": false
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 26 fours and 7 sixes.",
+          "correct": false
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were HDPK Dharmasena and SJA Taufel, and the match referee was RS Mahanama.",
+          "correct": false
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "YK Pathan top-scored with 47 runs.",
+          "correct": false
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "42 dot balls were bowled against Mumbai Indians in total.",
+          "correct": true
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 115 for 1.",
+          "correct": false
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won the toss and chose to bat first.",
+          "correct": false
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "GH Vihari was the player of the match.",
+          "correct": false
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    },
+    "v5": {
+      "correct": 16,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 11,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 5,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SK Raina was the player of the match.",
+          "correct": false
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 184 for 4.",
+          "correct": true
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "CH Gayle top-scored with 128 runs.",
+          "correct": true
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 45 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+          "correct": true
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were CB Gaffaney and VK Sharma, and the match referee was Chinmay Sharma.",
+          "correct": false
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 17 fours and 2 sixes.",
+          "correct": false
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 4 wickets.",
+          "correct": false
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Capitals won by 7 wickets.",
+          "correct": false
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad scored 157 for 8.",
+          "correct": false
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "B Kumar was the top wicket-taker against Gujarat Titans with 5 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": false
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Gujarat Titans won the toss and chose to bowl first.",
+          "correct": false
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 18 fours and 5 sixes.",
+          "correct": false
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+          "correct": true
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "G Gambhir and MK Tiwary were the joint top scorers with 30 runs each.",
+          "correct": false
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "42 dot balls were bowled against Mumbai Indians in total.",
+          "correct": true
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 115 for 1.",
+          "correct": false
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won the toss and chose to bat first.",
+          "correct": false
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "WP Saha was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    },
+    "v6": {
+      "correct": 19,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 14,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 5,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "G Gambhir was the player of the match.",
+          "correct": false
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 184 for 4.",
+          "correct": true
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "CH Gayle top-scored with 128 runs.",
+          "correct": true
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 31 for 2 in the powerplay (the first 6 overs).",
+          "correct": false
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+          "correct": true
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were CB Gaffaney and VK Sharma, and the match referee was Chinmay Sharma.",
+          "correct": false
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 17 fours and 2 sixes.",
+          "correct": false
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 17 runs.",
+          "correct": true
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 1 run.",
+          "correct": true
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad scored 157 for 8.",
+          "correct": false
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "DL Chahar, M Theekshana, RA Jadeja and M Pathirana were the joint top wicket-takers against Gujarat Titans with 2 wickets each.",
+          "correct": false
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 10 fours and 6 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+          "correct": true
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "G Gambhir and MK Tiwary were the joint top scorers with 30 runs each.",
+          "correct": false
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "39 dot balls were bowled against Mumbai Indians in total.",
+          "correct": false
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 115 for 1.",
+          "correct": false
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bat first.",
+          "correct": true
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "WP Saha was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "not_found",
+          "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+          "correct": false
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    },
+    "v7": {
+      "correct": 30,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 17,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 13,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "M Muralitharan was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 184 for 4.",
+          "correct": true
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "CH Gayle top-scored with 128 runs.",
+          "correct": true
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 45 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+          "correct": true
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were CB Gaffaney and A Nand Kishore, and the match referee was Chinmay Sharma.",
+          "correct": true
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 15 fours and 2 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 17 runs.",
+          "correct": true
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 1 run.",
+          "correct": true
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad were all out for 125.",
+          "correct": true
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "B Kumar was the top wicket-taker against Gujarat Titans with 5 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders scored 70 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 10 fours and 6 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+          "correct": true
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SC Ganguly top-scored with 88 runs.",
+          "correct": true
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "42 dot balls were bowled against Mumbai Indians in total.",
+          "correct": true
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 222 for 5.",
+          "correct": true
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bat first.",
+          "correct": true
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "WP Saha was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals received 6 extras (wides 2, no-balls 2, byes 0, leg-byes 2).",
+          "correct": true
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    },
+    "v8": {
+      "correct": 30,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 17,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 13,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "M Muralitharan was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 184 for 4.",
+          "correct": true
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "CH Gayle top-scored with 128 runs.",
+          "correct": true
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 45 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+          "correct": true
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were CB Gaffaney and A Nand Kishore, and the match referee was Chinmay Sharma.",
+          "correct": true
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 15 fours and 2 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 17 runs.",
+          "correct": true
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 1 run.",
+          "correct": true
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad were all out for 125.",
+          "correct": true
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "B Kumar was the top wicket-taker against Gujarat Titans with 5 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders scored 70 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 10 fours and 6 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+          "correct": true
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SC Ganguly top-scored with 88 runs.",
+          "correct": true
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "42 dot balls were bowled against Mumbai Indians in total.",
+          "correct": true
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 222 for 5.",
+          "correct": true
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bat first.",
+          "correct": true
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "WP Saha was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals received 6 extras (wides 2, no-balls 2, byes 0, leg-byes 2).",
+          "correct": true
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    },
+    "v9": {
+      "correct": 30,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 17,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 13,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "M Muralitharan was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 184 for 4.",
+          "correct": true
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "CH Gayle top-scored with 128 runs.",
+          "correct": true
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 45 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+          "correct": true
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were CB Gaffaney and A Nand Kishore, and the match referee was Chinmay Sharma.",
+          "correct": true
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 15 fours and 2 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 17 runs.",
+          "correct": true
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 1 run.",
+          "correct": true
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad were all out for 125.",
+          "correct": true
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "B Kumar was the top wicket-taker against Gujarat Titans with 5 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders scored 70 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 10 fours and 6 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+          "correct": true
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SC Ganguly top-scored with 88 runs.",
+          "correct": true
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "42 dot balls were bowled against Mumbai Indians in total.",
+          "correct": true
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 222 for 5.",
+          "correct": true
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bat first.",
+          "correct": true
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "WP Saha was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals received 6 extras (wides 2, no-balls 2, byes 0, leg-byes 2).",
+          "correct": true
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    },
+    "v10": {
+      "correct": 30,
+      "questions": 30,
+      "groups": {
+        "natural": {
+          "correct": 17,
+          "questions": 17
+        },
+        "typo": {
+          "correct": 13,
+          "questions": 13
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won by 9 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H002",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "M Muralitharan was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H003",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore scored 184 for 4.",
+          "correct": true
+        },
+        {
+          "id": "H004",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H005",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "CH Gayle top-scored with 128 runs.",
+          "correct": true
+        },
+        {
+          "id": "H006",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals scored 45 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H007",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H008",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+          "correct": true
+        },
+        {
+          "id": "H009",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were CB Gaffaney and A Nand Kishore, and the match referee was Chinmay Sharma.",
+          "correct": true
+        },
+        {
+          "id": "H010",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+          "correct": true
+        },
+        {
+          "id": "H011",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 15 fours and 2 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H012",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 17 runs.",
+          "correct": true
+        },
+        {
+          "id": "H013",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SV Samson top-scored with 85 runs.",
+          "correct": true
+        },
+        {
+          "id": "H014",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Royal Challengers Bangalore won by 1 run.",
+          "correct": true
+        },
+        {
+          "id": "H015",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad were all out for 125.",
+          "correct": true
+        },
+        {
+          "id": "H016",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "B Kumar was the top wicket-taker against Gujarat Titans with 5 wickets.",
+          "correct": true
+        },
+        {
+          "id": "H017",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Kolkata Knight Riders scored 70 for 1 in the powerplay (the first 6 overs).",
+          "correct": true
+        },
+        {
+          "id": "H018",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "KL Rahul was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H019",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bowl first.",
+          "correct": true
+        },
+        {
+          "id": "H020",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Mumbai Indians hit 10 fours and 6 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H021",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+          "correct": true
+        },
+        {
+          "id": "H022",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "SC Ganguly top-scored with 88 runs.",
+          "correct": true
+        },
+        {
+          "id": "H023",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "42 dot balls were bowled against Mumbai Indians in total.",
+          "correct": true
+        },
+        {
+          "id": "H024",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Chennai Super Kings scored 222 for 5.",
+          "correct": true
+        },
+        {
+          "id": "H025",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Chennai Super Kings won the toss and chose to bat first.",
+          "correct": true
+        },
+        {
+          "id": "H026",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "WP Saha was the player of the match.",
+          "correct": true
+        },
+        {
+          "id": "H027",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "Rajasthan Royals received 6 extras (wides 2, no-balls 2, byes 0, leg-byes 2).",
+          "correct": true
+        },
+        {
+          "id": "H028",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+          "correct": true
+        },
+        {
+          "id": "H029",
+          "type": "lookup",
+          "category": "typo",
+          "status": "answered",
+          "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+          "correct": true
+        },
+        {
+          "id": "H030",
+          "type": "lookup",
+          "category": "natural",
+          "status": "answered",
+          "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+          "correct": true
+        }
+      ]
+    }
+  },
+  "auto": {
+    "lookup": {
+      "correct": 30,
+      "questions": 30
+    },
+    "stats": {
+      "correct": 5,
+      "questions": 5
+    },
+    "unanswerable": {
+      "correct": 8,
+      "questions": 8
+    },
+    "all": {
+      "correct": 43,
+      "questions": 43
+    }
+  },
+  "auto_per_question": [
+    {
+      "id": "H001",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Did Chennai manage to chase down Kings XI Punjab at Wankhede on 31 May 2008?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Chennai Super Kings won by 9 wickets.",
+      "correct": true
+    },
+    {
+      "id": "H002",
+      "type": "lookup",
+      "category": "typo",
+      "question": "who was man of the macth in the RCB v Chennai Super Kngs game on 20 April 2009?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "M Muralitharan was the player of the match.",
+      "correct": true
+    },
+    {
+      "id": "H003",
+      "type": "lookup",
+      "category": "natural",
+      "question": "How many runs did Royal Challengers Bangalore finish on against Kings XI Punjab in Mohali on 2 April 2010?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Royal Challengers Bangalore scored 184 for 4.",
+      "correct": true
+    },
+    {
+      "id": "H004",
+      "type": "lookup",
+      "category": "typo",
+      "question": "who bowled the best against Mumbay Indians when they faced Kings XI Punjab on 10 May 2011?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "BA Bhatt was the top wicket-taker against Mumbai Indians with 4 wickets.",
+      "correct": true
+    },
+    {
+      "id": "H005",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Chris Gayle had a huge game for Bangalore against Delhi Daredevils in May 2012. How many runs did he make on 17 May 2012?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "CH Gayle top-scored with 128 runs.",
+      "correct": true
+    },
+    {
+      "id": "H006",
+      "type": "lookup",
+      "category": "typo",
+      "question": "what were Rajasthan Roylas on after the powerplay against RCB on 29 April 2013?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Rajasthan Royals scored 45 for 1 in the powerplay (the first 6 overs).",
+      "correct": true
+    },
+    {
+      "id": "H007",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Who decided to bowl first between Delhi Daredevils and Kings XI Punjab at Kotla on 19 May 2014?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Kings XI Punjab won the toss and chose to bowl first.",
+      "correct": true
+    },
+    {
+      "id": "H008",
+      "type": "lookup",
+      "category": "typo",
+      "question": "how many wides and other extras did Kolkatta Knight Riders get against Delhi Daredevils on 20 April 2015?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Kolkata Knight Riders received 7 extras (wides 3, no-balls 0, byes 0, leg-byes 4).",
+      "correct": true
+    },
+    {
+      "id": "H009",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Remind me who the umpires were for Rising Pune Supergiants versus KKR on 24 April 2016.",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "The umpires were CB Gaffaney and A Nand Kishore, and the match referee was Chinmay Sharma.",
+      "correct": true
+    },
+    {
+      "id": "H010",
+      "type": "lookup",
+      "category": "natural",
+      "question": "How many dot balls did Rising Pune face against Delhi Daredevils on 12 May 2017?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "46 dot balls were bowled against Rising Pune Supergiant in total.",
+      "correct": true
+    },
+    {
+      "id": "H011",
+      "type": "lookup",
+      "category": "typo",
+      "question": "Sunrizers Hyderabad v Rajasthan on 29 April 2018, how many fours and sixes did Sunrisers hit?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Sunrisers Hyderabad hit 15 fours and 2 sixes.",
+      "correct": true
+    },
+    {
+      "id": "H012",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Was Kings XI Punjab able to beat RCB at Chinnaswamy on 24 April 2019?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Royal Challengers Bangalore won by 17 runs.",
+      "correct": true
+    },
+    {
+      "id": "H013",
+      "type": "lookup",
+      "category": "typo",
+      "question": "who scored the most for Rajasthan Royals in their chase against Kings XI Punjab in Sharja on 27 September 2020?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "SV Samson top-scored with 85 runs.",
+      "correct": true
+    },
+    {
+      "id": "H014",
+      "type": "lookup",
+      "category": "natural",
+      "question": "That really close RCB and Delhi Capitals game on 27 April 2021, who won it?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Royal Challengers Bangalore won by 1 run.",
+      "correct": true
+    },
+    {
+      "id": "H015",
+      "type": "lookup",
+      "category": "typo",
+      "question": "how many did Sunrises Hyderabad make before getting bowled out by RCB on 8 May 2022?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Sunrisers Hyderabad were all out for 125.",
+      "correct": true
+    },
+    {
+      "id": "H016",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Who took the most wickets against Gujarat Titans when they played SRH on 15 May 2023?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "B Kumar was the top wicket-taker against Gujarat Titans with 5 wickets.",
+      "correct": true
+    },
+    {
+      "id": "H017",
+      "type": "lookup",
+      "category": "typo",
+      "question": "what was KKR's score after six overs agianst Lucknow Super Giants on 5 May 2024?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Kolkata Knight Riders scored 70 for 1 in the powerplay (the first 6 overs).",
+      "correct": true
+    },
+    {
+      "id": "H018",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Did KL Rahul get the man of the match award when Delhi Capitals played CSK on 5 April 2025?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "KL Rahul was the player of the match.",
+      "correct": true
+    },
+    {
+      "id": "H019",
+      "type": "lookup",
+      "category": "typo",
+      "question": "who won the tos between Gujrat Titans and Chennai Super Kings on 21 May 2026?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Chennai Super Kings won the toss and chose to bowl first.",
+      "correct": true
+    },
+    {
+      "id": "H020",
+      "type": "lookup",
+      "category": "natural",
+      "question": "How many fours and sixes did Mumbai hit chasing against Bangalore on 28 May 2008?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Mumbai Indians hit 10 fours and 6 sixes.",
+      "correct": true
+    },
+    {
+      "id": "H021",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Who was the match referee when Deccan Chargers played Rajasthan Royals in Kimberley on 11 May 2009?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "The umpires were GAV Baxter and HDPK Dharmasena, and the match referee was J Srinath.",
+      "correct": true
+    },
+    {
+      "id": "H022",
+      "type": "lookup",
+      "category": "typo",
+      "question": "tell me the top scorer for Kolkata Knight Ridres against Deccan Chargers on 1 April 2010",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "SC Ganguly top-scored with 88 runs.",
+      "correct": true
+    },
+    {
+      "id": "H023",
+      "type": "lookup",
+      "category": "natural",
+      "question": "How many deliveries went for no runs at all while Mumbai Indians batted against Kings XI Punjab on 2 May 2011?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "42 dot balls were bowled against Mumbai Indians in total.",
+      "correct": true
+    },
+    {
+      "id": "H024",
+      "type": "lookup",
+      "category": "typo",
+      "question": "what did Chenai Super Kings score against Delhi Daredevils at Chepauk on 25 May 2012?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Chennai Super Kings scored 222 for 5.",
+      "correct": true
+    },
+    {
+      "id": "H025",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Did Dhoni win the toss for CSK against Delhi Daredevils on 14 May 2013, and what did CSK choose?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Chennai Super Kings won the toss and chose to bat first.",
+      "correct": true
+    },
+    {
+      "id": "H026",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Who was named player of the match for Sunrisers Hyderabad versus Kings XI Punjab on 14 May 2014?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "WP Saha was the player of the match.",
+      "correct": true
+    },
+    {
+      "id": "H027",
+      "type": "lookup",
+      "category": "typo",
+      "question": "how many extras were given to Rajasthan Royals by Chennai Super Kings on 10 May 2015 at Chidambaram?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Rajasthan Royals received 6 extras (wides 2, no-balls 2, byes 0, leg-byes 2).",
+      "correct": true
+    },
+    {
+      "id": "H028",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Did Sunrisers hit any sixes in their chase against Gujarat Lions on 21 April 2016?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Sunrisers Hyderabad hit 14 fours and 0 sixes.",
+      "correct": true
+    },
+    {
+      "id": "H029",
+      "type": "lookup",
+      "category": "typo",
+      "question": "who was the leading wicket taker againt Gujarat Lions when Delhi Daredevils played them on 4 May 2017?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "K Rabada and PJ Cummins were the joint top wicket-takers against Gujarat Lions with 2 wickets each.",
+      "correct": true
+    },
+    {
+      "id": "H030",
+      "type": "lookup",
+      "category": "natural",
+      "question": "Who won the rain-affected Delhi Daredevils v Rajasthan Royals match on 2 May 2018?",
+      "route": "lookup",
+      "status": "answered",
+      "answer": "Delhi Daredevils won by 4 runs (D/L method).",
+      "correct": true
+    },
+    {
+      "id": "H031",
+      "type": "stats",
+      "category": "natural",
+      "question": "Can you tell me how many runs KL Rahul made across the 2021 IPL?",
+      "route": "stats",
+      "status": "answered",
+      "answer": "KL Rahul scored 626 runs in IPL 2021.",
+      "correct": true
+    },
+    {
+      "id": "H032",
+      "type": "stats",
+      "category": "typo",
+      "question": "how many sixes did KL Rahool hit in the whole of IPL 2022?",
+      "route": "stats",
+      "status": "answered",
+      "answer": "KL Rahul hit 30 sixes in IPL 2022.",
+      "correct": true
+    },
+    {
+      "id": "H033",
+      "type": "stats",
+      "category": "typo",
+      "question": "total fours by Virat Kohlli in IPL 2015?",
+      "route": "stats",
+      "status": "answered",
+      "answer": "Virat Kohli hit 35 fours in IPL 2015.",
+      "correct": true
+    },
+    {
+      "id": "H034",
+      "type": "stats",
+      "category": "natural",
+      "question": "Across all of IPL 2019, how many runs did Chris Gayle score?",
+      "route": "stats",
+      "status": "answered",
+      "answer": "Chris Gayle scored 490 runs in IPL 2019.",
+      "correct": true
+    },
+    {
+      "id": "H035",
+      "type": "stats",
+      "category": "typo",
+      "question": "how many sixs did Rohit Sharma hit during IPL 2017?",
+      "route": "stats",
+      "status": "answered",
+      "answer": "Rohit Sharma hit 9 sixes in IPL 2017.",
+      "correct": true
+    },
+    {
+      "id": "H036",
+      "type": "unanswerable",
+      "category": "natural",
+      "question": "How many spectators watched Mumbai Indians play Rajasthan Royals on 13 April 2019?",
+      "route": "lookup",
+      "status": "not_found",
+      "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+      "correct": true
+    },
+    {
+      "id": "H037",
+      "type": "unanswerable",
+      "category": "typo",
+      "question": "what was the fastest ball bowled in the Dlehi Capitals v Royal Challengers Bangalore game on 5 October 2020?",
+      "route": "lookup",
+      "status": "not_found",
+      "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+      "correct": true
+    },
+    {
+      "id": "H038",
+      "type": "unanswerable",
+      "category": "natural",
+      "question": "Which commentator called the Mumbai Indians versus Sunrisers Hyderabad match on 17 April 2021?",
+      "route": "lookup",
+      "status": "not_found",
+      "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+      "correct": true
+    },
+    {
+      "id": "H039",
+      "type": "unanswerable",
+      "category": "typo",
+      "question": "how many sixes did KL Rahul hit for Kolkatta Knight Riders against Sunrisers Hyderabad on 15 April 2022?",
+      "route": "none",
+      "status": "not_found",
+      "answer": "Not found. I found no matching match for KL Rahul.",
+      "correct": true
+    },
+    {
+      "id": "H040",
+      "type": "unanswerable",
+      "category": "natural",
+      "question": "Who won the toss between Punjab Kings and Rajasthan Royals on 3 January 2023?",
+      "route": "none",
+      "status": "not_found",
+      "answer": "Not found. No matches in my data fit the teams, dates or ground in this question.",
+      "correct": true
+    },
+    {
+      "id": "H041",
+      "type": "unanswerable",
+      "category": "natural",
+      "question": "What was the pitch like when Sunrisers Hyderabad played Kolkata Knight Riders on 21 May 2024?",
+      "route": "lookup",
+      "status": "not_found",
+      "answer": "Not found. The matching text doesn't contain the detail you asked for.",
+      "correct": true
+    },
+    {
+      "id": "H042",
+      "type": "unanswerable",
+      "category": "typo",
+      "question": "who won Sunrizers Hyderabad vs Kolkata Knight Riders in the IPL 2028 final?",
+      "route": "none",
+      "status": "not_found",
+      "answer": "Not found. My data covers IPL 2008 to 2026, and has no matches for 2028.",
+      "correct": true
+    },
+    {
+      "id": "H043",
+      "type": "unanswerable",
+      "category": "natural",
+      "question": "How many runs did Mumbai Indians score against Chennai Super Kings at Lord's on 2 May 2026?",
+      "route": "none",
+      "status": "not_found",
+      "answer": "Not found. I couldn't find the ground or place 'Lord's' in my data.",
+      "correct": true
+    }
+  ],
+  "finished_at": "2026-12-28T09:08:02+00:00"
+}

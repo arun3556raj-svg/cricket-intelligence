@@ -1,10 +1,14 @@
 import json
 from pathlib import Path
 from collections import Counter
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 keys = Counter()
 
-for path in Path("data/raw").glob("*.json"):
+for path in (ROOT / "data/raw").glob("*.json"):
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f)
     for key in data["info"]:
@@ -12,7 +16,7 @@ for path in Path("data/raw").glob("*.json"):
 
 print(keys)
 
-with open("data/raw/335982.json", "r", encoding="utf-8") as f:
+with open((ROOT / "data/raw/335982.json"), "r", encoding="utf-8") as f:
     info = json.load(f)["info"]
 
 for key in info:

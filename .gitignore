@@ -2,3 +2,8 @@
 .env
 __pycache__/
 data/raw/
+.pytest_cache/
+.cache/
+data/processed/cricket.sqlite
+models/cricket_reranker/
+!.env.example
