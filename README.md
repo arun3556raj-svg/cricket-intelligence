@@ -35,6 +35,8 @@ The answer column checks the answer copied from match text, without Groq. With a
 
 This test shows that the earlier perfect scores were too optimistic. The search usually finds the right chunk, but the app often picks the wrong sentence from that match or doesn't understand the wording. The held-out set is still small, and I wrote these questions myself. All details are in [evals/results/heldout_v1.md](evals/results/heldout_v1.md). After this first run, I started using these 43 questions for development. I'll use 20 separate questions written by me for the final test.
 
+I checked why v4 got only 4/30. Its saved embeddings match the current chunks, but embedding search alone often returns a different match between the same teams. See [docs/v4_dense_check.md](docs/v4_dense_check.md).
+
 ### Groq answers
 
 I haven't measured Groq answers for correctness or faithfulness yet. Faithfulness means the answer is supported by the match text given to the model. My Groq key wasn't available in the environment where I ran this test, so there are no Groq numbers here.
