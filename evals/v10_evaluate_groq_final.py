@@ -199,6 +199,29 @@ def main():
         raise SystemExit("The saved results used different questions or a different model.")
     REQUESTS[:] = data.get("api_requests", [])
     partial = data.setdefault("partial", {})
+
+    # Get the answers first so the daily limit doesn't leave questions without Groq answers.
+    if not data.get("answers_cached"):
+        for version in ("auto",):
+            if version in data["versions"]:
+                continue
+            done = {r["id"] for r in partial.get(version, [])}
+            for q in questions:
+                if q["id"] in done:
+                    continue
+                client.records = []
+                if version == "auto":
+                    assistant.ask(q["question"], mode="auto", use_llm=True)
+                else:
+                    assistant.ask(q["question"], mode="lookup", use_llm=True, version=version)
+                error = interrupted(client.records)
+                save(data)
+                if error:
+                    raise SystemExit(f"Stopped while getting answers at {version} {q['id']}: {error} Run again to resume with the cache.")
+            print(f"Cached answers for {version}.", flush=True)
+        data["answers_cached"] = True
+        save(data)
+
     for version in ("auto", "v8", "v9", "v10"):
         if version in data["versions"]:
             continue
@@ -247,9 +270,12 @@ def main():
                         }, ensure_ascii=False)},
                     ])
             except Exception as error:
-                save(data)
-                raise SystemExit(f"Judge stopped at {version} {q['id']}: {error} Run again to resume with the cache.") from error
-            rows.append({
+                if not DAILY_LIMIT["reached"]:
+                    save(data)
+                    raise SystemExit(f"Judge stopped at {version} {q['id']}: {error} Run again to resume with the cache.") from error
+                verdict = None
+                print(f"{version} {q['id']}: daily limit reached; saving answer without a judge result.", flush=True)
+            row = {
                 "id": q["id"],
                 "type": q["type"],
                 "question": q["question"],
@@ -266,9 +292,19 @@ def main():
                 "judge_records": [
                     {k: v for k, v in r.items() if k != "messages"} for r in judge.records
                 ],
-            })
+            }
+            unjudged = data.setdefault("unjudged", {}).setdefault(version, [])
+            unjudged[:] = [r for r in unjudged if r["id"] != q["id"]]
+            if verdict is None:
+                unjudged.append(row)
+                save(data)
+                continue
+            rows.append(row)
             save(data)
             print(version, q["id"], result["method"], verdict, flush=True)
+        if data.get("unjudged", {}).get(version):
+            save(data)
+            continue
         data["versions"][version] = {
             "questions": len(rows),
             "correct": sum(r["judge"].get("correct") is True for r in rows),
@@ -279,7 +315,13 @@ def main():
         partial.pop(version, None)
         if not partial:
             data.pop("partial", None)
+        unjudged_all = data.get("unjudged", {})
+        unjudged_all.pop(version, None)
+        if not unjudged_all:
+            data.pop("unjudged", None)
         save(data)
+    if data.get("unjudged"):
+        raise SystemExit("Some answers have no judge result because of the daily limit. Run again later to resume.")
 
 
 if __name__ == "__main__":
