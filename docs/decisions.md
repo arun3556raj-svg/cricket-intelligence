@@ -31,3 +31,8 @@
 - I fine-tuned the small reranker on 240 question-and-text pairs. Fine-tuning means training an existing model a bit more on my own data. Its top-1 result went from 41/82 to 40/82.
 - I kept the rules for routing and the original reranker, because training didn't improve either one.
 - Both training runs were small enough to finish on CPU here. I also added a Colab notebook for running them again.
+
+## Held-out test
+
+- I froze the held-out questions in a commit before running them, and ran each version once.
+- I left the system unchanged after seeing the held-out results, so the reported numbers still describe the tested system.

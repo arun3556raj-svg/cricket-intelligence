@@ -14,6 +14,54 @@ You can ask about one match, like who won the toss, or ask for a statistic, like
 
 ## Results
 
+### Held-out test
+
+A held-out test is a set of questions I keep aside until the system is finished. I made 43 new questions: 30 about individual matches, 5 statistics questions and 8 that should return "Not found". Some have spelling mistakes. The match questions use matches that weren't in my earlier questions or reranker training. I saved the set first, ran all versions once, and didn't tune anything on it.
+
+| Version | Method | Top-1 | Top-5 | MRR | Natural top-1 | Typo top-1 | Correct lookup answers |
+|---|---|---:|---:|---:|---:|---:|---:|
+| v1 | IDF keyword search | 16/30 | 30/30 | 0.714 | 12/17 | 4/13 | 14/30 |
+| v2 | BM25 | 15/30 | 28/30 | 0.673 | 11/17 | 4/13 | 13/30 |
+| v3 | BM25 with stemming | 15/30 | 25/30 | 0.652 | 11/17 | 4/13 | 12/30 |
+| v4 | Dense embeddings | 4/30 | 14/30 | 0.275 | 2/17 | 2/13 | 2/30 |
+| v5 | Hybrid BM25 and embeddings | 14/30 | 28/30 | 0.627 | 11/17 | 3/13 | 6/30 |
+| v6 | Hybrid with reranking | 13/30 | 28/30 | 0.654 | 10/17 | 3/13 | 9/30 |
+| v7 | Filtered hybrid with reranking | 22/30 | 30/30 | 0.867 | 13/17 | 9/13 | 15/30 |
+| v8 | Filtered search with generated answer | 22/30 | 30/30 | 0.867 | 13/17 | 9/13 | 15/30 |
+| v9 | Cricket query expansion | 22/30 | 30/30 | 0.867 | 13/17 | 9/13 | 15/30 |
+| v10 | Evidence check and query rewrite | 22/30 | 30/30 | 0.867 | 13/17 | 9/13 | 15/30 |
+
+The answer column checks the answer copied from match text, without Groq. With automatic routing, the chatbot got 15/30 lookup answers and 4/5 statistics answers right, and returned "Not found" for 8/8 unanswerable questions, so 27/43 overall.
+
+This test shows that the earlier perfect scores were too optimistic. The search usually finds the right chunk, but the app often picks the wrong sentence from that match or doesn't understand the wording. The held-out set is still small, and I wrote these questions myself. All details are in [evals/results/heldout_v1.md](evals/results/heldout_v1.md).
+
+### Groq answers
+
+I haven't measured Groq answers for correctness or faithfulness yet. Faithfulness means the answer is supported by the match text given to the model. My Groq key wasn't available in the environment where I ran this test, so there are no Groq numbers here.
+
+### Statistics checked against outside sources
+
+| Check | My answer | Outside value | Same? | Source |
+|---|---:|---:|---|---|
+| KL Rahul sixes in IPL 2018 | 32 | 32 | yes | [source](https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats) |
+| KL Rahul runs in IPL 2018 | 659 | 659 | yes | [source](https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats) |
+| KL Rahul fours in IPL 2018 | 66 | 66 | yes | [source](https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats) |
+| KL Rahul runs in IPL 2020 | 670 | 670 | yes | [source](https://en.wikipedia.org/wiki/2020_Indian_Premier_League) |
+| Virat Kohli runs in IPL 2016 | 973 | 973 | yes | [source](https://en.wikipedia.org/wiki/2016_Indian_Premier_League) |
+| David Warner runs in IPL 2017 | 641 | 641 | yes | [source](https://en.wikipedia.org/wiki/2017_Indian_Premier_League) |
+| Jos Buttler runs in IPL 2022 | 863 | 863 | yes | [source](https://en.wikipedia.org/wiki/2022_Indian_Premier_League) |
+| Yuzvendra Chahal wickets in IPL 2022 | 27 | 27 | yes | [source](https://en.wikipedia.org/wiki/2022_Indian_Premier_League) |
+| Shubman Gill runs in IPL 2023 | 890 | 890 | yes | [source](https://en.wikipedia.org/wiki/2023_Indian_Premier_League) |
+| Mohammed Shami wickets in IPL 2023 | 28 | 28 | yes | [source](https://en.wikipedia.org/wiki/2023_Indian_Premier_League) |
+| Harshal Patel wickets in IPL 2024 | 24 | 24 | yes | [source](https://en.wikipedia.org/wiki/2024_Indian_Premier_League) |
+| Highest innings in IPL 2024 | 287 | 287 | yes | [source](https://en.wikipedia.org/wiki/2024_Indian_Premier_League) |
+| Matches in IPL 2018 | 60 | 60 | yes | [source](https://en.wikipedia.org/wiki/2018_Indian_Premier_League) |
+| Matches in IPL 2024 | 71 | 74 | no | [source](https://en.wikipedia.org/wiki/2024_Indian_Premier_League) |
+
+13 of 14 matched. For IPL 2024, Wikipedia says the tournament featured 74 matches, while my downloaded Cricsheet data has 71 files for that season. This is only a sample, so it doesn't prove every statistic is right.
+
+### Earlier development results
+
 I measured every retrieval version on the same v4 lookup questions. Top-1 means the first result contains the answer. Top-5 means one of the first five does. MRR gives more credit when the first correct result is higher in the list, up to the tenth result.
 
 | Version | Method | Top-1 | Top-5 | MRR | Easy top-1 | Hard top-1 | Alias top-1 | Median ms |
@@ -33,7 +81,7 @@ v8 uses the same search as v7 and adds generated answers. The table above only m
 
 For statistics, 38/40 answers matched my older Set B answers. The other two differ because I now count wins decided by a super over. I also checked 14 statistics against outside sources, and 13 matched. The details are in [docs/external_checks.md](docs/external_checks.md).
 
-I haven't measured answers written by Groq yet, because that needs a Groq key. The question set is small and I used it while improving the search, so these scores don't tell me how the app will do on every question.
+I used this earlier question set while improving the search, which is why I made the held-out test above.
 
 ## Run it on Windows
 
