@@ -14,7 +14,33 @@ You can ask about one match, like who won the toss, or ask for a statistic, like
 
 ## Results
 
-### Held-out test
+### Final test on 20 new questions
+
+I made 20 new questions for the final test: 12 about individual matches, 4 statistics questions and 4 that should return "Not found". Four have spelling mistakes. F014 is labeled as a typo question in the saved file, but it has no spelling mistake; it's a statistics question, so this doesn't affect the retrieval table. The match questions use matches that weren't in my earlier questions or reranker training. I saved the questions in a commit, ran all ten versions once, and didn't change the app afterwards.
+
+| Version | Method | Top-1 | Top-5 | MRR | Natural top-1 | Typo top-1 | Correct lookup answers |
+|---|---|---:|---:|---:|---:|---:|---:|
+| v1 | IDF keyword search | 7/12 | 11/12 | 0.736 | 5/9 | 2/3 | 8/12 |
+| v2 | BM25 | 7/12 | 11/12 | 0.708 | 6/9 | 1/3 | 8/12 |
+| v3 | BM25 with stemming | 6/12 | 11/12 | 0.662 | 5/9 | 1/3 | 8/12 |
+| v4 | Dense embeddings | 2/12 | 6/12 | 0.306 | 2/9 | 0/3 | 3/12 |
+| v5 | Hybrid BM25 and embeddings | 5/12 | 11/12 | 0.614 | 4/9 | 1/3 | 7/12 |
+| v6 | Hybrid with reranking | 9/12 | 11/12 | 0.799 | 7/9 | 2/3 | 9/12 |
+| v7 | Filtered hybrid with reranking | 9/12 | 12/12 | 0.875 | 6/9 | 3/3 | 9/12 |
+| v8 | Filtered search with generated answer | 9/12 | 12/12 | 0.875 | 6/9 | 3/3 | 9/12 |
+| v9 | Cricket query expansion | 9/12 | 12/12 | 0.875 | 6/9 | 3/3 | 9/12 |
+| v10 | Evidence check and query rewrite | 9/12 | 12/12 | 0.875 | 6/9 | 3/3 | 9/12 |
+
+Without Groq, the chatbot with automatic routing got **17/20** correct: 9/12 match questions, 4/4 statistics questions and 4/4 questions that should return "Not found".
+
+The three wrong answers were all from the right match, but the app returned the wrong fact:
+- F005 asked which bowler bowled the most dot balls to Pune Warriors. The app returned the total number of dot balls against Kings XI Punjab.
+- F009 asked who took the most wickets for Gujarat Titans against Punjab Kings. The app returned the bowlers who took wickets against Gujarat Titans.
+- F012 asked what total Lucknow Super Giants finished with. The app returned the match winner.
+
+This set is small, and I wrote these questions myself. The questions are in [evals/questions/set_f_final_v1.jsonl](evals/questions/set_f_final_v1.jsonl), and the results are in [evals/results/final_20_v1.md](evals/results/final_20_v1.md).
+
+### First test on 43 questions
 
 A held-out test is a set of questions I keep aside until the system is finished. I made 43 new questions: 30 about individual matches, 5 statistics questions and 8 that should return "Not found". Some have spelling mistakes. The match questions use matches that weren't in my earlier questions or reranker training. I saved the set first, ran all versions once, and didn't tune anything on it.
 
@@ -33,7 +59,7 @@ A held-out test is a set of questions I keep aside until the system is finished.
 
 The answer column checks the answer copied from match text, without Groq. With automatic routing, the chatbot got 15/30 lookup answers and 4/5 statistics answers right, and returned "Not found" for 8/8 unanswerable questions, so 27/43 overall.
 
-This test shows that the earlier perfect scores were too optimistic. In the first run, the app often picked the wrong sentence from a match or didn't understand the wording. The held-out set is still small, and I wrote these questions myself. All details are in [evals/results/heldout_v1.md](evals/results/heldout_v1.md). After this first run, I started using these 43 questions for development. I'll use 20 separate questions written by me for the final test.
+This test shows that the earlier perfect scores were too optimistic. In the first run, the app often picked the wrong sentence from a match or didn't understand the wording. The held-out set is still small, and I wrote these questions myself. All details are in [evals/results/heldout_v1.md](evals/results/heldout_v1.md). After this first run, I started using these 43 questions for development. I later made 20 separate questions for the final test above.
 
 ### The same 43 questions after fixing problems
 
@@ -62,7 +88,7 @@ I corrected the judge's faithfulness decisions only for not-found responses and 
 
 Across the whole evaluation, including an interrupted first run, Groq used 54,913 tokens in 82 successful calls: 27,064 for writing answers and 27,849 for judging. I reused cached responses between versions. I haven't calculated the cost. The first run hit Groq's rate limits, so I changed the evaluation script to wait and save progress after each question.
 
-This is a small set that I wrote myself, and the same model judged its own answers. These 43 questions are now development questions, and my own 20 questions will be the final test. The details and each correction are in [evals/results/groq_heldout_v1.md](evals/results/groq_heldout_v1.md).
+This is a small set that I wrote myself, and the same model judged its own answers. These 43 questions are now development questions. The details and each correction are in [evals/results/groq_heldout_v1.md](evals/results/groq_heldout_v1.md).
 
 ### Statistics checked against outside sources
 
@@ -187,7 +213,7 @@ The download script keeps your existing files if `data/raw` already has match fi
 
 ## Speed and cost
 
-I sent 15 requests through the API on Linux without Groq. The median time was 48.9 ms, and 95% of requests finished within 195.6 ms. These requests used no LLM tokens. Details are in [evals/results/api_benchmark.json](evals/results/api_benchmark.json).
+I sent 15 requests through the API on Linux without Groq. The median time was 32.1 ms, and 95% of requests finished within 238.3 ms. These requests used no LLM tokens. Details are in [evals/results/api_benchmark.json](evals/results/api_benchmark.json).
 
 ## Training and other tools
 
@@ -204,6 +230,7 @@ There's also a [Colab notebook](notebooks/v1_train_cricket_models.ipynb). The tr
 - [How the project works](docs/how_it_works.md)
 - [Decisions and trade-offs](docs/decisions.md)
 - [Fixing the development questions](docs/development_fixes.md)
+- [Final test](docs/final_test.md)
 - [Organising the project](docs/phase1_organise.md)
 
 ## Data credit

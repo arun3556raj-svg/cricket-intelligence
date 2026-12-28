@@ -19,7 +19,7 @@ This is my flagship AI engineering project on IPL cricket data. I want to build 
 - Never guess. Read the file or check the source. Only real measured numbers go in the README.
 - Show me the old path and new path before moving files, keep older versions, and check that imports still run. Use `git mv` to move tracked files.
 
-- The 43 questions in `evals/questions/set_h_heldout_v1.jsonl` are now development questions. Keep their original results. My own 20 questions will be the final test, so don't tune on those.
+- The 43 questions in `evals/questions/set_h_heldout_v1.jsonl` are now development questions. Keep their original results. The final test is the 20 questions in `evals/questions/set_f_final_v1.jsonl`. Keep its first results and don't tune on those questions.
 
 ## Project setup
 

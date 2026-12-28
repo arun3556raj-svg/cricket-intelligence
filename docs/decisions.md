@@ -37,3 +37,8 @@
 - I froze the held-out questions in a commit before running them, and ran each version once.
 - I left the system unchanged during the first run and the first Groq evaluation. Later, I used those 43 questions to fix problems and kept the original results separately. See [development fixes](development_fixes.md).
 - I only correct spelling mistakes in search for v7 to v10, so v1 to v6 still show how the simpler search methods work. The chatbot corrects questions before answering in every version.
+
+## Final test
+
+- I prepared 20 new questions myself for the final test and saved them before running the app.
+- Without Groq, the chatbot got 17/20 correct. I left the app unchanged after this test. See [final test notes](final_test.md).

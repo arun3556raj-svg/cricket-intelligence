@@ -21,6 +21,6 @@ The statistics checks stayed the same: 38/40 older statistics answers matched, a
 
 ## Trade-off
 
-These rules make the app better at wording similar to my development questions. A new question can still be phrased in a way the rules don't cover. The 43/43 result is a development result because I changed the app using those same questions. I'll use my own 20 questions for the final test.
+These rules make the app better at wording similar to my development questions. A new question can still be phrased in a way the rules don't cover. The 43/43 result is a development result because I changed the app using those same questions. I later made 20 new questions for the [final test](final_test.md).
 
 I haven't run Groq again after these changes.
