@@ -10076,5 +10076,22 @@
     }
   },
   "answers": {},
-  "stats": {}
+  "stats": {
+    "Set B v3, fan names": {
+      "correct": 38,
+      "questions": 40
+    },
+    "Set B v3, Cricsheet names": {
+      "correct": 38,
+      "questions": 40
+    },
+    "Rule-based routing": {
+      "correct": 122,
+      "questions": 122
+    },
+    "External statistics checks": {
+      "correct": 13,
+      "questions": 14
+    }
+  }
 }

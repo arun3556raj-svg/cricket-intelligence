@@ -1,0 +1,101 @@
+[
+  {
+    "label": "KL Rahul sixes in IPL 2018",
+    "question": "How many sixes did KL Rahul hit in 2018?",
+    "external_value": 32,
+    "source": "https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "KL Rahul runs in IPL 2018",
+    "question": "How many runs did KL Rahul score in 2018?",
+    "external_value": 659,
+    "source": "https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "KL Rahul fours in IPL 2018",
+    "question": "How many fours did KL Rahul hit in 2018?",
+    "external_value": 66,
+    "source": "https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "KL Rahul runs in IPL 2020",
+    "question": "How many runs did KL Rahul score in IPL 2020?",
+    "external_value": 670,
+    "source": "https://en.wikipedia.org/wiki/2020_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "Virat Kohli runs in IPL 2016",
+    "question": "How many runs did Virat Kohli score in IPL 2016?",
+    "external_value": 973,
+    "source": "https://en.wikipedia.org/wiki/2016_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "David Warner runs in IPL 2017",
+    "question": "How many runs did David Warner score in IPL 2017?",
+    "external_value": 641,
+    "source": "https://en.wikipedia.org/wiki/2017_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "Jos Buttler runs in IPL 2022",
+    "question": "How many runs did Jos Buttler score in IPL 2022?",
+    "external_value": 863,
+    "source": "https://en.wikipedia.org/wiki/2022_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "Yuzvendra Chahal wickets in IPL 2022",
+    "question": "How many wickets did Yuzvendra Chahal take in IPL 2022?",
+    "external_value": 27,
+    "source": "https://en.wikipedia.org/wiki/2022_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "Shubman Gill runs in IPL 2023",
+    "question": "How many runs did Shubman Gill score in IPL 2023?",
+    "external_value": 890,
+    "source": "https://en.wikipedia.org/wiki/2023_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "Mohammed Shami wickets in IPL 2023",
+    "question": "How many wickets did Mohammed Shami take in IPL 2023?",
+    "external_value": 28,
+    "source": "https://en.wikipedia.org/wiki/2023_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "Harshal Patel wickets in IPL 2024",
+    "question": "How many wickets did Harshal Patel take in IPL 2024?",
+    "external_value": 24,
+    "source": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "Highest innings in IPL 2024",
+    "question": "What is the highest innings total in IPL 2024?",
+    "external_value": 287,
+    "source": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "Matches in IPL 2018",
+    "question": "How many matches were played in IPL 2018?",
+    "external_value": 60,
+    "source": "https://en.wikipedia.org/wiki/2018_Indian_Premier_League",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "label": "Matches in IPL 2024",
+    "question": "How many matches were played in IPL 2024?",
+    "external_value": 74,
+    "source": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+    "checked_on": "2026-12-28",
+    "note": "Wikipedia says the tournament featured 74 matches. The downloaded Cricsheet data contains 71 files for 2024."
+  }
+]

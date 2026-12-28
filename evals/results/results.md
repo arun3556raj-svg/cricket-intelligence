@@ -13,3 +13,12 @@ I measured every retrieval version on the same v4 lookup questions. Top-1 means 
 | v7 | Filtered hybrid with reranking | 81/82 | 82/82 | 0.994 | 40/40 | 29/30 | 12/12 | 207.9 |
 | v9 | Cricket query expansion | 81/82 | 82/82 | 0.994 | 40/40 | 29/30 | 12/12 | 246.9 |
 | v10 | Evidence check and query rewrite | 81/82 | 82/82 | 0.994 | 40/40 | 29/30 | 12/12 | 187.4 |
+
+## Statistics and routing
+
+| Check | Correct |
+|---|---:|
+| Set B v3, fan names | 38/40 |
+| Set B v3, Cricsheet names | 38/40 |
+| Rule-based routing | 122/122 |
+| External statistics checks | 13/14 |

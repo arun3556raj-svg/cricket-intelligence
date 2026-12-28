@@ -182,12 +182,7 @@ class EntityResolver:
                     previous = tokens[i - 1] if i > 0 else ""
                     if info.venues or previous in {"at", "in"}:
                         # A city used as a location should not also become a team.
-                        if previous in {"at", "in"} and not info.venues:
-                            values = set()
-                            i += 1
-                            found = True
-                            break
-                        values = set()
+                        used[i] = True
                         i += 1
                         found = True
                         break
