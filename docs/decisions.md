@@ -41,4 +41,4 @@
 ## Final test
 
 - I prepared 20 new questions myself for the final test and saved them before running the app.
-- Without Groq, the chatbot got 17/20 correct. I left the app unchanged after this test. See [final test notes](final_test.md).
+- Without Groq, the chatbot got 17/20 correct. With Groq, it got 20/20. I left the app unchanged after this test. See [final test notes](final_test.md).

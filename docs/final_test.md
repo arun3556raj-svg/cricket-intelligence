@@ -16,6 +16,12 @@ The chatbot got 43/43 on the development questions after I fixed it, but 17/20 o
 
 I kept the app as it was for this test. If I fix these later, I'll need another new set of questions to measure it fairly.
 
+## Results with Groq
+
+With Groq enabled, automatic routing got 20/20 correct, including F005, F009 and F012. This shows why I keep Groq as an option: it can read the match text when my answer rules pick the wrong sentence. The app still works without Groq, which saves free-tier requests.
+
+Groq judged only 6 questions before reaching its daily limit. I checked all the answers myself. Details are in [evals/results/groq_final_20_v1.md](../evals/results/groq_final_20_v1.md).
+
 ## Other checks
 
 All 36 automated tests passed. On the earlier questions, the chatbot answered 82/82 lookup questions and returned "Not found" for 8/8 unanswerable questions. Statistics matched 38/40 older answers and 13/14 outside checks, the same as before.

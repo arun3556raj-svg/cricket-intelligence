@@ -38,6 +38,8 @@ The three wrong answers were all from the right match, but the app returned the 
 - F009 asked who took the most wickets for Gujarat Titans against Punjab Kings. The app returned the bowlers who took wickets against Gujarat Titans.
 - F012 asked what total Lucknow Super Giants finished with. The app returned the match winner.
 
+With Groq enabled, the chatbot with automatic routing answered **20/20** correctly, including the three match questions it got wrong without Groq. v8, v9 and v10 each got 16/20 because they only look up individual matches and couldn't answer the four statistics questions. I checked every saved answer against the expected answer and its source. Groq reached its daily limit after judging 6 of the 20 questions, so the other 14 were checked only by me. This run used 16,387 tokens. See [the final Groq results](evals/results/groq_final_20_v1.md).
+
 This set is small, and I wrote these questions myself. The questions are in [evals/questions/set_f_final_v1.jsonl](evals/questions/set_f_final_v1.jsonl), and the results are in [evals/results/final_20_v1.md](evals/results/final_20_v1.md).
 
 ### First test on 43 questions
