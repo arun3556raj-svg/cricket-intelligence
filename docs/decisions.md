@@ -21,7 +21,7 @@
 - I used FastAPI and a plain HTML page because I already know FastAPI and the page only needs a question box and answers.
 - The app works without a Groq key by copying answers from the match text. This also keeps the free-tier usage low.
 - I cache Groq responses and limit the number of new calls per process.
-- I haven't measured Groq answers or their cost because I didn't have a Groq key in this environment.
+- I measured Groq answers on the 43 development questions. Automatic routing got 39/43 correct. I haven't calculated the cost. See [the Groq results](../evals/results/groq_heldout_v1.md).
 - The rate limiter keeps counts in memory, so it works for one server process. Several processes would need shared storage.
 
 ## Training

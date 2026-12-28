@@ -39,7 +39,24 @@ I checked why v4 got only 4/30. Its saved embeddings match the current chunks, b
 
 ### Groq answers
 
-I haven't measured Groq answers for correctness or faithfulness yet. Faithfulness means the answer is supported by the match text given to the model. My Groq key wasn't available in the environment where I ran this test, so there are no Groq numbers here.
+I ran Groq on all 43 questions before changing the system. I used `openai/gpt-oss-20b` both to write the answers and to judge them, then checked the saved answers myself. Faithfulness means the answer is supported by the match text given to the model.
+
+| Version | Correct | Faithful after my review | Faithful according to Groq judge |
+|---|---:|---:|---:|
+| v8 | 35/43 | 43/43 | 33/43 |
+| v9 | 35/43 | 43/43 | 33/43 |
+| v10 | 35/43 | 43/43 | 33/43 |
+| Automatic routing | 39/43 | 43/43 | 38/43 |
+
+In each version, Groq wrote 26 answers, and all 26 were correct and supported by the cited text. Groq also returned not found five times, and four of those were correct. One answer was a fallback copied from the match text because the app rejected Groq's quote; that fallback was correct. The remaining responses came from rules or, with automatic routing, SQL statistics.
+
+All four versions gave the same lookup answers because Groq received the same text in each version. v8, v9 and v10 only look up individual matches, so they couldn't answer the five season statistics questions. Automatic routing answered four of those five. The app also mistook "Sunrisers" for a player in two questions and returned not found.
+
+I corrected the judge's faithfulness decisions only for not-found responses and requests to choose a match. I counted these as faithful because they didn't invent match facts, even when they failed to answer the question. This makes the overall faithfulness score higher, so it's useful to look at the 26 answers Groq actually wrote as well.
+
+Across the whole evaluation, including an interrupted first run, Groq used 54,913 tokens in 82 successful calls: 27,064 for writing answers and 27,849 for judging. I reused cached responses between versions. I haven't calculated the cost. The first run hit Groq's rate limits, so I changed the evaluation script to wait and save progress after each question.
+
+This is a small set that I wrote myself, and the same model judged its own answers. These 43 questions are now development questions, and my own 20 questions will be the final test. The details and each correction are in [evals/results/groq_heldout_v1.md](evals/results/groq_heldout_v1.md).
 
 ### Statistics checked against outside sources
 
@@ -115,6 +132,14 @@ To test Groq on five questions:
 ```powershell
 python -m evals.v2_evaluate_answers --llm --limit 5
 ```
+
+To run Groq on all 43 development questions with v8, v9, v10 and automatic routing:
+
+```powershell
+python -m evals.v5_evaluate_groq
+```
+
+This saves progress after each question. If it stops, run the same command again to continue with the saved results and cached responses.
 
 ## Docker
 

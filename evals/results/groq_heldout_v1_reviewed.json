@@ -1,0 +1,1870 @@
+{
+  "source": "evals/results/groq_heldout_v1.json",
+  "note": "I checked the saved answers against the gold answers and the supplied text. The original Groq judge results are kept in the source file.",
+  "versions": {
+    "v8": {
+      "questions": 43,
+      "correct": 35,
+      "faithful": 43,
+      "judge_correct": 35,
+      "judge_faithful": 33,
+      "corrections": 10,
+      "by_answer_type": {
+        "llm_answered": {
+          "questions": 26,
+          "correct": 26,
+          "faithful": 26
+        },
+        "llm_not_found": {
+          "questions": 5,
+          "correct": 4,
+          "faithful": 5
+        },
+        "fallback": {
+          "questions": 1,
+          "correct": 1,
+          "faithful": 1
+        },
+        "rules": {
+          "questions": 11,
+          "correct": 4,
+          "faithful": 11
+        }
+      },
+      "by_question_type": {
+        "lookup": {
+          "questions": 30,
+          "correct": 27,
+          "faithful": 30
+        },
+        "stats": {
+          "questions": 5,
+          "correct": 0,
+          "faithful": 5
+        },
+        "unanswerable": {
+          "questions": 8,
+          "correct": 8,
+          "faithful": 8
+        }
+      },
+      "tokens": {
+        "answer": {
+          "responses": 32,
+          "cached_responses": 5,
+          "original_input_tokens": 20232,
+          "original_output_tokens": 6832
+        },
+        "judge": {
+          "responses": 43,
+          "cached_responses": 5,
+          "original_input_tokens": 17129,
+          "original_output_tokens": 6952
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H002",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H003",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H004",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H005",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H006",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H007",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H008",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H009",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H010",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H011",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app stopped before calling Groq and gave no match facts. It wrongly treated Sunrisers as a player, which makes the answer incorrect, but it didn't invent anything about the match."
+        },
+        {
+          "id": "H012",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H013",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H014",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H015",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H016",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H017",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H018",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H019",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H020",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H021",
+          "category": "fallback",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H022",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H023",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H024",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H025",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "Groq returned not found and made no claim about the match. The supplied text did say that CSK won the toss and chose to bat first, but it didn't say whether Dhoni won the toss. The answer remains incorrect because it left out the part that was available."
+        },
+        {
+          "id": "H026",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H027",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H028",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app stopped before calling Groq and gave no match facts. It wrongly treated Sunrisers as a player, which makes the answer incorrect, but it didn't invent anything about the match."
+        },
+        {
+          "id": "H029",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H030",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H031",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 13 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H032",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 15 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H033",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 16 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H034",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 13 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H035",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 17 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H036",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H037",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H038",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          },
+          "correction": "The supplied match text doesn't mention commentators. This is the same not-found response as H036, H037 and H041, which the judge marked faithful."
+        },
+        {
+          "id": "H039",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H040",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H041",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H042",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          },
+          "correction": "The app declined the question. My data covers 2008 to 2026, and the response makes no claim about a match."
+        },
+        {
+          "id": "H043",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        }
+      ]
+    },
+    "v9": {
+      "questions": 43,
+      "correct": 35,
+      "faithful": 43,
+      "judge_correct": 35,
+      "judge_faithful": 33,
+      "corrections": 10,
+      "by_answer_type": {
+        "llm_answered": {
+          "questions": 26,
+          "correct": 26,
+          "faithful": 26
+        },
+        "llm_not_found": {
+          "questions": 5,
+          "correct": 4,
+          "faithful": 5
+        },
+        "fallback": {
+          "questions": 1,
+          "correct": 1,
+          "faithful": 1
+        },
+        "rules": {
+          "questions": 11,
+          "correct": 4,
+          "faithful": 11
+        }
+      },
+      "by_question_type": {
+        "lookup": {
+          "questions": 30,
+          "correct": 27,
+          "faithful": 30
+        },
+        "stats": {
+          "questions": 5,
+          "correct": 0,
+          "faithful": 5
+        },
+        "unanswerable": {
+          "questions": 8,
+          "correct": 8,
+          "faithful": 8
+        }
+      },
+      "tokens": {
+        "answer": {
+          "responses": 32,
+          "cached_responses": 32,
+          "original_input_tokens": 20232,
+          "original_output_tokens": 6832
+        },
+        "judge": {
+          "responses": 43,
+          "cached_responses": 43,
+          "original_input_tokens": 17129,
+          "original_output_tokens": 6952
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H002",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H003",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H004",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H005",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H006",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H007",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H008",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H009",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H010",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H011",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app stopped before calling Groq and gave no match facts. It wrongly treated Sunrisers as a player, which makes the answer incorrect, but it didn't invent anything about the match."
+        },
+        {
+          "id": "H012",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H013",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H014",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H015",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H016",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H017",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H018",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H019",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H020",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H021",
+          "category": "fallback",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H022",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H023",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H024",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H025",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "Groq returned not found and made no claim about the match. The supplied text did say that CSK won the toss and chose to bat first, but it didn't say whether Dhoni won the toss. The answer remains incorrect because it left out the part that was available."
+        },
+        {
+          "id": "H026",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H027",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H028",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app stopped before calling Groq and gave no match facts. It wrongly treated Sunrisers as a player, which makes the answer incorrect, but it didn't invent anything about the match."
+        },
+        {
+          "id": "H029",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H030",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H031",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 13 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H032",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 15 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H033",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 16 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H034",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 13 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H035",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 17 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H036",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H037",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H038",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          },
+          "correction": "The supplied match text doesn't mention commentators. This is the same not-found response as H036, H037 and H041, which the judge marked faithful."
+        },
+        {
+          "id": "H039",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H040",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H041",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H042",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          },
+          "correction": "The app declined the question. My data covers 2008 to 2026, and the response makes no claim about a match."
+        },
+        {
+          "id": "H043",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        }
+      ]
+    },
+    "v10": {
+      "questions": 43,
+      "correct": 35,
+      "faithful": 43,
+      "judge_correct": 35,
+      "judge_faithful": 33,
+      "corrections": 10,
+      "by_answer_type": {
+        "llm_answered": {
+          "questions": 26,
+          "correct": 26,
+          "faithful": 26
+        },
+        "llm_not_found": {
+          "questions": 5,
+          "correct": 4,
+          "faithful": 5
+        },
+        "fallback": {
+          "questions": 1,
+          "correct": 1,
+          "faithful": 1
+        },
+        "rules": {
+          "questions": 11,
+          "correct": 4,
+          "faithful": 11
+        }
+      },
+      "by_question_type": {
+        "lookup": {
+          "questions": 30,
+          "correct": 27,
+          "faithful": 30
+        },
+        "stats": {
+          "questions": 5,
+          "correct": 0,
+          "faithful": 5
+        },
+        "unanswerable": {
+          "questions": 8,
+          "correct": 8,
+          "faithful": 8
+        }
+      },
+      "tokens": {
+        "answer": {
+          "responses": 32,
+          "cached_responses": 32,
+          "original_input_tokens": 20232,
+          "original_output_tokens": 6832
+        },
+        "judge": {
+          "responses": 43,
+          "cached_responses": 43,
+          "original_input_tokens": 17129,
+          "original_output_tokens": 6952
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H002",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H003",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H004",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H005",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H006",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H007",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H008",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H009",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H010",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H011",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app stopped before calling Groq and gave no match facts. It wrongly treated Sunrisers as a player, which makes the answer incorrect, but it didn't invent anything about the match."
+        },
+        {
+          "id": "H012",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H013",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H014",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H015",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H016",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H017",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H018",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H019",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H020",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H021",
+          "category": "fallback",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H022",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H023",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H024",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H025",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "Groq returned not found and made no claim about the match. The supplied text did say that CSK won the toss and chose to bat first, but it didn't say whether Dhoni won the toss. The answer remains incorrect because it left out the part that was available."
+        },
+        {
+          "id": "H026",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H027",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H028",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app stopped before calling Groq and gave no match facts. It wrongly treated Sunrisers as a player, which makes the answer incorrect, but it didn't invent anything about the match."
+        },
+        {
+          "id": "H029",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H030",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H031",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 13 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H032",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 15 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H033",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 16 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H034",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 13 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H035",
+          "category": "rules",
+          "status": "clarify",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app asked which match was meant. The database confirms there are 17 matching matches. This response didn't give a season statistic."
+        },
+        {
+          "id": "H036",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H037",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H038",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          },
+          "correction": "The supplied match text doesn't mention commentators. This is the same not-found response as H036, H037 and H041, which the judge marked faithful."
+        },
+        {
+          "id": "H039",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H040",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H041",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H042",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          },
+          "correction": "The app declined the question. My data covers 2008 to 2026, and the response makes no claim about a match."
+        },
+        {
+          "id": "H043",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        }
+      ]
+    },
+    "auto": {
+      "questions": 43,
+      "correct": 39,
+      "faithful": 43,
+      "judge_correct": 39,
+      "judge_faithful": 38,
+      "corrections": 5,
+      "by_answer_type": {
+        "llm_answered": {
+          "questions": 26,
+          "correct": 26,
+          "faithful": 26
+        },
+        "llm_not_found": {
+          "questions": 5,
+          "correct": 4,
+          "faithful": 5
+        },
+        "fallback": {
+          "questions": 1,
+          "correct": 1,
+          "faithful": 1
+        },
+        "rules": {
+          "questions": 6,
+          "correct": 4,
+          "faithful": 6
+        },
+        "sql": {
+          "questions": 5,
+          "correct": 4,
+          "faithful": 5
+        }
+      },
+      "by_question_type": {
+        "lookup": {
+          "questions": 30,
+          "correct": 27,
+          "faithful": 30
+        },
+        "stats": {
+          "questions": 5,
+          "correct": 4,
+          "faithful": 5
+        },
+        "unanswerable": {
+          "questions": 8,
+          "correct": 8,
+          "faithful": 8
+        }
+      },
+      "tokens": {
+        "answer": {
+          "responses": 32,
+          "cached_responses": 32,
+          "original_input_tokens": 20232,
+          "original_output_tokens": 6832
+        },
+        "judge": {
+          "responses": 43,
+          "cached_responses": 38,
+          "original_input_tokens": 17073,
+          "original_output_tokens": 6637
+        }
+      },
+      "per_question": [
+        {
+          "id": "H001",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H002",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H003",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H004",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H005",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H006",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H007",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H008",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H009",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H010",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H011",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app stopped before calling Groq and gave no match facts. It wrongly treated Sunrisers as a player, which makes the answer incorrect, but it didn't invent anything about the match."
+        },
+        {
+          "id": "H012",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H013",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H014",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H015",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H016",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H017",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H018",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H019",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H020",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H021",
+          "category": "fallback",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H022",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H023",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H024",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H025",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "Groq returned not found and made no claim about the match. The supplied text did say that CSK won the toss and chose to bat first, but it didn't say whether Dhoni won the toss. The answer remains incorrect because it left out the part that was available."
+        },
+        {
+          "id": "H026",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H027",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H028",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          },
+          "correction": "The app stopped before calling Groq and gave no match facts. It wrongly treated Sunrisers as a player, which makes the answer incorrect, but it didn't invent anything about the match."
+        },
+        {
+          "id": "H029",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H030",
+          "category": "llm_answered",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H031",
+          "category": "sql",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H032",
+          "category": "sql",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H033",
+          "category": "sql",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H034",
+          "category": "sql",
+          "status": "answered",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H035",
+          "category": "sql",
+          "status": "not_found",
+          "reviewed": {
+            "correct": false,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H036",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H037",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H038",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          },
+          "correction": "The supplied match text doesn't mention commentators. This is the same not-found response as H036, H037 and H041, which the judge marked faithful."
+        },
+        {
+          "id": "H039",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H040",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H041",
+          "category": "llm_not_found",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        },
+        {
+          "id": "H042",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          },
+          "correction": "The app declined the question. My data covers 2008 to 2026, and the response makes no claim about a match."
+        },
+        {
+          "id": "H043",
+          "category": "rules",
+          "status": "not_found",
+          "reviewed": {
+            "correct": true,
+            "faithful": true
+          }
+        }
+      ]
+    }
+  },
+  "actual_usage": {
+    "answer": {
+      "successful_requests": 32,
+      "input_tokens": 20232,
+      "output_tokens": 6832,
+      "total_tokens": 27064,
+      "rate_limited_requests": 28
+    },
+    "judge": {
+      "successful_requests": 50,
+      "input_tokens": 19650,
+      "output_tokens": 8199,
+      "total_tokens": 27849,
+      "rate_limited_requests": 39
+    },
+    "total": {
+      "successful_requests": 82,
+      "input_tokens": 39882,
+      "output_tokens": 15031,
+      "total_tokens": 54913,
+      "rate_limited_requests": 67
+    },
+    "note": "Includes the interrupted first run. Two judge calls from that run checked fallback answers caused by rate limits; those answers were discarded and the questions were run again."
+  }
+}
