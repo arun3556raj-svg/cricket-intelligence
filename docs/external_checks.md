@@ -21,4 +21,4 @@ I checked these answers against published pages, because my Set B answers were c
 
 Checked on 28 December 2026.
 
-- Matches in IPL 2024: Wikipedia says the tournament featured 74 matches. The downloaded Cricsheet data contains 71 files for 2024.
+- Matches in IPL 2024: Wikipedia says the tournament featured 74 matches. The downloaded Cricsheet data contains 71 files for 2024. The three missing matches were abandoned because of rain without a ball being bowled: Gujarat Titans vs Kolkata Knight Riders on 13 May 2024 (1426301), Sunrisers Hyderabad vs Gujarat Titans on 16 May 2024 (1426304), and Rajasthan Royals vs Kolkata Knight Riders on 19 May 2024 (1426308).

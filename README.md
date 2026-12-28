@@ -33,7 +33,7 @@ A held-out test is a set of questions I keep aside until the system is finished.
 
 The answer column checks the answer copied from match text, without Groq. With automatic routing, the chatbot got 15/30 lookup answers and 4/5 statistics answers right, and returned "Not found" for 8/8 unanswerable questions, so 27/43 overall.
 
-This test shows that the earlier perfect scores were too optimistic. The search usually finds the right chunk, but the app often picks the wrong sentence from that match or doesn't understand the wording. The held-out set is still small, and I wrote these questions myself. All details are in [evals/results/heldout_v1.md](evals/results/heldout_v1.md).
+This test shows that the earlier perfect scores were too optimistic. The search usually finds the right chunk, but the app often picks the wrong sentence from that match or doesn't understand the wording. The held-out set is still small, and I wrote these questions myself. All details are in [evals/results/heldout_v1.md](evals/results/heldout_v1.md). After this first run, I started using these 43 questions for development. I'll use 20 separate questions written by me for the final test.
 
 ### Groq answers
 
@@ -58,7 +58,7 @@ I haven't measured Groq answers for correctness or faithfulness yet. Faithfulnes
 | Matches in IPL 2018 | 60 | 60 | yes | [source](https://en.wikipedia.org/wiki/2018_Indian_Premier_League) |
 | Matches in IPL 2024 | 71 | 74 | no | [source](https://en.wikipedia.org/wiki/2024_Indian_Premier_League) |
 
-13 of 14 matched. For IPL 2024, Wikipedia says the tournament featured 74 matches, while my downloaded Cricsheet data has 71 files for that season. This is only a sample, so it doesn't prove every statistic is right.
+13 of 14 matched. For IPL 2024, Wikipedia says the tournament featured 74 matches, while my downloaded Cricsheet data has 71 files for that season. The three missing matches were abandoned because of rain without a ball being bowled: Gujarat Titans vs Kolkata Knight Riders on 13 May 2024, Sunrisers Hyderabad vs Gujarat Titans on 16 May 2024, and Rajasthan Royals vs Kolkata Knight Riders on 19 May 2024. I checked these against the [2024 IPL match list](https://en.wikipedia.org/wiki/2024_Indian_Premier_League), and none of their match IDs are in my data. This is only a sample, so it doesn't prove every statistic is right.
 
 ### Earlier development results
 
