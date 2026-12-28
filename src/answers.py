@@ -213,7 +213,9 @@ class CricketAssistant:
                     "wins": "wins", "highest_total": "highest total", "boundaries": "boundaries",
                 }
                 additions.append("how many " + words.get(metric, ""))
-        return question + (" " + " ".join(additions) if additions else "")
+        if additions:
+            return question.rstrip(" ?.!") + " " + " ".join(additions) + "?"
+        return question
 
     def ask(self, question, mode="auto", use_llm=True, history=None, version="v10"):
         question = question.strip()
