@@ -7,14 +7,13 @@ This is my flagship AI engineering project on IPL cricket data. I want to build 
 - Every line of this project should match how I write: README, code comments, docs and commit messages. Use my messages as the reference.
 - Write in simple, direct, first person, like I'm explaining it to someone. You can fix my grammar, but keep it close to how I talk. Don't make it too polished.
 - No marketing words, no emojis, nothing that sounds AI written.
-- Show me one sample README section and wait for my ok before writing the rest.
 - Use KL Rahul in cricket examples.
 
 ## Working with me
 
-- Do one phase at a time. Stop after each phase and tell me what changed and why.
-- In phase 2, stop after each RAG version too, and wait for my ok before starting the next one.
-- Keep reports short and ask me only when you really need me.
+- Continue through the whole project without stopping after each phase or RAG version.
+- Make your own decisions and note them in `docs/`. If something needs my API key, Colab or approval, keep working on everything else and list the remaining items at the end.
+- Keep reports short and ask me only when you really need me. Keep docs simple enough for me to learn from.
 - Explain every new term in one simple line when it first appears.
 - After each phase, add short notes in `docs/` on what we built, why, the trade-off and the numbers, so I can prepare for interviews.
 - Never guess. Read the file or check the source. Only real measured numbers go in the README.
@@ -28,7 +27,8 @@ This is my flagship AI engineering project on IPL cricket data. I want to build 
 - My machine is weak for heavy runs, so use Colab for training.
 - For LLM calls I use Groq's free tier. Cache responses, test on small samples and ask me before any long run.
 - Use my existing `data/raw/` first. I deleted my original local copy, so download from Cricsheet when needed and tell me if anything differs from the saved data.
-- Never commit `.env` or `data/raw/`. Ask me before pushing or publishing.
+- Never commit `.env` or `data/raw/`.
+- Commit after each working step and push to a working branch, never directly to `main`. Ask me before deploying publicly or merging into `main`.
 
 ## Run commands
 
