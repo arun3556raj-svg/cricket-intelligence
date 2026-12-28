@@ -10,9 +10,17 @@ I measured every retrieval version on the same v4 lookup questions. Top-1 means 
 | v4 | Dense embeddings | 29/82 | 46/82 | 0.442 | 16/40 | 13/30 | 0/12 | 133.1 |
 | v5 | Hybrid BM25 and embeddings | 38/82 | 71/82 | 0.607 | 21/40 | 15/30 | 2/12 | 167.1 |
 | v6 | Hybrid with reranking | 41/82 | 73/82 | 0.650 | 24/40 | 15/30 | 2/12 | 260.2 |
-| v7 | Filtered hybrid with reranking | 81/82 | 82/82 | 0.994 | 40/40 | 29/30 | 12/12 | 207.9 |
-| v9 | Cricket query expansion | 81/82 | 82/82 | 0.994 | 40/40 | 29/30 | 12/12 | 246.9 |
-| v10 | Evidence check and query rewrite | 81/82 | 82/82 | 0.994 | 40/40 | 29/30 | 12/12 | 187.4 |
+| v7 | Filtered hybrid with reranking | 82/82 | 82/82 | 1.000 | 40/40 | 30/30 | 12/12 | 251.2 |
+| v8 | Filtered search with generated answer | 82/82 | 82/82 | 1.000 | 40/40 | 30/30 | 12/12 | 224.8 |
+| v9 | Cricket query expansion | 82/82 | 82/82 | 1.000 | 40/40 | 30/30 | 12/12 | 229.8 |
+| v10 | Evidence check and query rewrite | 82/82 | 82/82 | 1.000 | 40/40 | 30/30 | 12/12 | 174.5 |
+
+## Answer checks
+
+| Version | Method | Questions | Correct | Notes |
+|---|---|---:|---:|---|
+| v10-extractive | v10, answer copied from match text | 82 | 82/82 | No LLM used. |
+| unanswerable | Questions that should return not found | 8 | 8/8 | Only an explicit not-found answer counts as correct. |
 
 ## Statistics and routing
 

@@ -1,0 +1,218 @@
+{
+  "platform": "Linux-6.12.120+-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "startup_seconds": 11.16,
+  "all": {
+    "requests": 15,
+    "median_ms": 48.94,
+    "p95_ms": 195.64
+  },
+  "stats": {
+    "requests": 6,
+    "median_ms": 37.27,
+    "p95_ms": 51.62
+  },
+  "lookup": {
+    "requests": 6,
+    "median_ms": 135.47,
+    "p95_ms": 207.74
+  },
+  "llm_calls": 0,
+  "rows": [
+    {
+      "question": "How many sixes did KL Rahul hit in 2018?",
+      "route": "stats",
+      "status": "answered",
+      "ms": 29.87,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "Who won CSK vs MI on 21 May 2013?",
+      "route": "lookup",
+      "status": "answered",
+      "ms": 120.13,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "How many runs did Virat Kohli score in IPL 2016?",
+      "route": "stats",
+      "status": "answered",
+      "ms": 52.52,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "Who was player of the match when Mumbai Indians played Kolkata Knight Riders on 22 March 2010?",
+      "route": "lookup",
+      "status": "answered",
+      "ms": 139.94,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "Who won the IPL 2035 final?",
+      "route": "none",
+      "status": "not_found",
+      "ms": 4.21,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "How many sixes did KL Rahul hit in 2018?",
+      "route": "stats",
+      "status": "answered",
+      "ms": 43.11,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "Who won CSK vs MI on 21 May 2013?",
+      "route": "lookup",
+      "status": "answered",
+      "ms": 130.99,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "How many runs did Virat Kohli score in IPL 2016?",
+      "route": "stats",
+      "status": "answered",
+      "ms": 31.42,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "Who was player of the match when Mumbai Indians played Kolkata Knight Riders on 22 March 2010?",
+      "route": "lookup",
+      "status": "answered",
+      "ms": 91.64,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "Who won the IPL 2035 final?",
+      "route": "none",
+      "status": "not_found",
+      "ms": 4.64,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "How many sixes did KL Rahul hit in 2018?",
+      "route": "stats",
+      "status": "answered",
+      "ms": 10.15,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "Who won CSK vs MI on 21 May 2013?",
+      "route": "lookup",
+      "status": "answered",
+      "ms": 187.58,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "How many runs did Virat Kohli score in IPL 2016?",
+      "route": "stats",
+      "status": "answered",
+      "ms": 48.94,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "Who was player of the match when Mumbai Indians played Kolkata Knight Riders on 22 March 2010?",
+      "route": "lookup",
+      "status": "answered",
+      "ms": 214.46,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    },
+    {
+      "question": "Who won the IPL 2035 final?",
+      "route": "none",
+      "status": "not_found",
+      "ms": 4.97,
+      "usage": {
+        "llm_calls": 0,
+        "cached_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_cost_usd": 0
+      }
+    }
+  ]
+}

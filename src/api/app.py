@@ -71,7 +71,7 @@ def create_app(assistant=None):
         if app.state.assistant is None:
             from src.answers import CricketAssistant
             app.state.assistant = CricketAssistant()
-            if os.environ.get("PRELOAD_MODELS", "0") == "1":
+            if os.environ.get("PRELOAD_MODELS", "1") == "1":
                 app.state.assistant.engine.load_dense()
                 app.state.assistant.engine.load_reranker()
         yield

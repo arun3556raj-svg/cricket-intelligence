@@ -1,0 +1,4 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunks_sha256": "4cc38650c1d32d4737cf6049b087e3178e6fbfa6efa07d4cab7fbd31c7fe8844"
+}

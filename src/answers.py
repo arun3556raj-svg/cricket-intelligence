@@ -105,7 +105,7 @@ class CricketAssistant:
             "date": m["date"],
             "season": m["year"],
             "teams": [m["team1"], m["team2"]],
-            "venue": m["venue"],
+            "venue": m["venue_original"],
             "title": f"{m['team1']} vs {m['team2']}, {m['date']}",
             "url": f"/api/matches/{match_id}",
         }
