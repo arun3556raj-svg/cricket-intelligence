@@ -8,6 +8,15 @@ TEAM_GROUPS = {
 }
 
 TEAM_SHORT_NAMES = {
+    "Sunrisers": "Sunrisers Hyderabad",
+    "Royals": "Rajasthan Royals",
+    "Knight Riders": "Kolkata Knight Riders",
+    "Super Kings": "Chennai Super Kings",
+    "Daredevils": "Delhi Daredevils",
+    "Super Giants": "Lucknow Super Giants",
+    "Titans": "Gujarat Titans",
+    "Rising Pune": "Rising Pune Supergiants",
+    "Challengers": "Royal Challengers Bengaluru",
     "CSK": "Chennai Super Kings",
     "Chennai": "Chennai Super Kings",
     "MI": "Mumbai Indians",

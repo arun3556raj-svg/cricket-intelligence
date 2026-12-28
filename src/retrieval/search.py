@@ -48,14 +48,16 @@ EXPANSIONS = {
 
 SUMMARY_PATTERN = re.compile(
     r"\b(toss|umpires?|umpired|referee|officials|player of the match|man of the match|"
-    r"match award|standout|who won|who came out on top|result|finish(?:ed)?|winner)\b",
+    r"match award|standout|who won|who came out on top|result|finish(?:ed)?|winner|"
+    r"decided to bowl|chose to bowl|decided to bat|chose to bat|chase down)\b",
     re.I,
 )
 INNINGS_PATTERN = re.compile(
     r"\b(powerplay|first six|first 6|six overs|fours?|sixes|maximums?|boundaries|"
     r"boundary|dot balls?|scoreless|extras|wides|byes|top scorer|top scored|"
     r"top run getter|biggest score|wickets?|wicket taker|bowling|led the batting|"
-    r"damage with the ball|after six overs)\b",
+    r"damage with the ball|after six overs|scored the most|leading wicket taker|"
+    r"bowled the best|best bowling|no runs at all|deliveries went for no runs)\b",
     re.I,
 )
 
@@ -100,7 +102,16 @@ def expand_cricket(question):
 
 
 def wanted_kind(question):
+    sentences = [s for s in re.split(r"(?<=[.!?])\s+", question.strip()) if s.strip()]
+    if len(sentences) > 1:
+        last = wanted_kind(sentences[-1])
+        if last:
+            return last
     text = normalize(question)
+    if re.search(r"\bhow many runs did\b.*\b(make|score|get)\b", text):
+        return "innings"
+    if re.search(r"\bwhat did\b.*\bscore\b|\bhow many did\b", text):
+        return "innings"
     summary = bool(SUMMARY_PATTERN.search(text))
     innings = bool(INNINGS_PATTERN.search(text))
     if summary and not innings:
@@ -338,21 +349,39 @@ class SearchEngine:
 
         # Look for the team named next to the action, for example
         # "how many sixes did Kolkata Knight Riders hit".
+        candidates = []
         for team, group in zip(info.teams, info.team_filters):
             names = set(group + [team])
             names.update(k for k, v in TEAM_SHORT_NAMES.items() if v == team)
             for name in names:
                 n = re.escape(normalize(name))
                 patterns = [
-                    rf"\bdid {n} (?:hit|score|make|get|receive|post|put)\b",
+                    rf"\bdid {n} (?:hit|score|make|get|receive|post|put|face|finish|end)\b",
                     rf"\b{n} (?:innings|powerplay|first six|score|extras|boundary|boundaries)\b",
+                    rf"\bwhile {n} (?:batted|was batting|were batting)\b",
+                    rf"\b(?:given|awarded) to {n}\b",
+                    rf"\bwhat (?:was|were) {n} on\b",
                     rf"\b(?:for|against) {n}\b",
                 ]
-                if any(re.search(p, text) for p in patterns[:2]):
-                    return group
+                for priority, pattern in enumerate(patterns):
+                    m = re.search(pattern, text)
+                    if m:
+                        candidates.append((priority, m.start(), group))
+        if candidates:
+            candidates.sort(key=lambda x: (x[0], x[1]))
+            priority, start, group = candidates[0]
+            # In batting questions, "against" names the other team.
+            # Bowling questions describe the innings of the team after "against".
+            bowling = re.search(r"\b(wickets?|wicket takers?|bowling|bowled|bowlers?|dot balls?|scoreless|no runs)\b", text)
+            if text[start:].startswith("against ") and not bowling and start > positions[0][0]:
+                return positions[0][1]
+            return group
         return positions[0][1]
 
     def search(self, question, version="v9", k=5):
+        if version in ("v7", "v8", "v9", "v10"):
+            from src.question_text import clean_question
+            question = clean_question(question, self.resolver)
         if version == "v1":
             scores = self.lexical("idf").scores(question)
             ranking = rank(scores)
