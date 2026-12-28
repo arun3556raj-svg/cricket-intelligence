@@ -7,14 +7,14 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "src"))
-from facts_innings import (  # noqa: E402
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT))
+from src.data.facts_innings import (  # noqa: E402
     batter_runs, boundary_counts, bowler_wickets, extras_breakdown,
     powerplay_score, split_innings, total_dot_balls, total_runs,
 )
 
-EVALS = ROOT / "evals"
+EVALS = ROOT / "evals" / "archive" / "v2"
 RAW = ROOT / "data" / "raw"
 CHUNKS = ROOT / "data" / "processed" / "chunks.jsonl"
 
@@ -426,7 +426,7 @@ def main():
         raise ValueError("Set B question count or template limit failed")
     for row in stats_rows: row.pop("template", None)
     write_jsonl(EVALS / "set_b_stats_v2.jsonl", stats_rows)
-    old_a = read_jsonl(EVALS / "set_a_lookup.jsonl")
+    old_a = read_jsonl(ROOT / "evals" / "archive" / "v1" / "set_a_lookup.jsonl")
     ambiguity, examples = old_ambiguity(matches, old_a, chunks)
     # Match count table uses every JSON file; a no-result has no outcome.winner.
     table = "\n".join(f"| {season} | {s['match_counts'][season]} | {s['no_result'][season]} | {s['super_matches'][season]} |" for season in seasons)

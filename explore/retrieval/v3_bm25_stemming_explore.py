@@ -3,10 +3,15 @@ import json
 import re
 import math
 from nltk.stem import PorterStemmer
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
 
 # 1. Load chunks
 chunks = []
-with open("data/processed/chunks.jsonl", "r", encoding="utf-8") as f:
+with open((ROOT / "data/processed/chunks.jsonl"), "r", encoding="utf-8") as f:
     for line in f:
         chunks.append(json.loads(line))
 
@@ -108,11 +113,18 @@ for score, i in pairs[:5]:
     matched = [w for w in set(question) if w in all_counts[i]]
     print(round(score, 2), chunks[i]["chunk_id"], matched)
 
+for chunk_id in ["548355_summary", "548355_innings_1"]:
+    i = next(
+        i for i, chunk in enumerate(chunks)
+        if chunk["chunk_id"] == chunk_id
+    )
+
+    print(f"\n{chunk_id}")
 
     for word in sorted(set(question)):
         if word in all_counts[i]:
             print(word, ":", all_counts[i][word])
-
+            
 
 # 8. Find the gold chunk's rank
 for rank, (score, i) in enumerate(pairs):

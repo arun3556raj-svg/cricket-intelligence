@@ -1,7 +1,13 @@
 import json
+import sys
 from datetime import date
+from pathlib import Path
 
-from facts_innings import (wickets_lost, split_innings, top_scorers, top_bowlers, total_runs,
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from src.config import ROOT
+from src.data.facts_innings import (wickets_lost, split_innings, top_scorers, top_bowlers, total_runs,
                            top_dot_bowlers, powerplay_score, reached_over_six, boundary_counts, 
                            extras_breakdown, total_dot_balls)
 
@@ -182,7 +188,7 @@ def match_chunks(data):
 
 if __name__ == "__main__":
     for name in ["335982", "1082625", "1082648", "1178424"]:
-        with open(f"data/raw/{name}.json", "r", encoding="utf-8") as f:
+        with open(ROOT / "data" / "raw" / f"{name}.json", "r", encoding="utf-8") as f:
             data = json.load(f)
 
         print(result_sentence(data["info"]))

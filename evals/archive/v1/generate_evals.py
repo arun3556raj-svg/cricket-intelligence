@@ -7,13 +7,13 @@ from collections import Counter, defaultdict
 from datetime import date, datetime
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "src"))
-from facts_innings import (  # noqa: E402
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT))
+from src.data.facts_innings import (  # noqa: E402
     batter_runs, boundary_counts, bowler_wickets, split_innings, total_runs,
 )
 
-EVALS = ROOT / "evals"
+EVALS = ROOT / "evals" / "archive" / "v1"
 CHUNKS = ROOT / "data" / "processed" / "chunks.jsonl"
 RAW = ROOT / "data" / "raw"
 
@@ -199,7 +199,7 @@ def main():
     matches = get_data()
     stats_rows, checks = make_stats_set(matches)
     chunks_time = CHUNKS.stat().st_mtime
-    facts_time = (ROOT / "src" / "facts_innings.py").stat().st_mtime
+    facts_time = (ROOT / "src" / "data" / "facts_innings.py").stat().st_mtime
     time_note = ("chunks.jsonl is older than facts_innings.py" if chunks_time < facts_time
                  else "chunks.jsonl is newer than or the same age as facts_innings.py")
     sample_a = "\n".join(f"- {r['question']} — {r['gold_answer']} (`{r['gold_chunk_id']}`)" for r in lookup[:10])
@@ -229,8 +229,8 @@ def main():
 
 ## Input freshness
 - `data/processed/chunks.jsonl`: {chunks_stamp} (filesystem timestamp).
-- `src/facts_innings.py`: {facts_stamp} (filesystem timestamp).
-- Conclusion: {time_note}. Rerun `src/build_docs.py` only if you intend to refresh chunks from the current source/data.
+- `src/data/facts_innings.py`: {facts_stamp} (filesystem timestamp).
+- Conclusion: {time_note}. Rerun `src/data/build_docs.py` only if you intend to refresh chunks from the current source/data.
 """
     (EVALS / "generation_notes.md").write_text(notes, encoding="utf-8")
     print(notes)

@@ -1,14 +1,19 @@
-
+import gc
 import json
 import re
 import math
 import torch
 from nltk.stem import PorterStemmer
-from sentence_transformers import SentenceTransformer
+from sentence_transformers import SentenceTransformer, CrossEncoder
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
 
 # 1. Load chunks
 chunks = []
-with open("data/processed/chunks.jsonl", "r", encoding="utf-8") as f:
+with open((ROOT / "data/processed/chunks.jsonl"), "r", encoding="utf-8") as f:
     for line in f:
         chunks.append(json.loads(line))
 
@@ -63,7 +68,6 @@ for word in doc_freq:
     idf[word] = math.log(
         1 + (n - doc_freq[word] + 0.5) / (doc_freq[word] + 0.5)
     )
-
 
 
 
@@ -122,7 +126,7 @@ model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
 
 # 2. Load previously saved corpus embeddings
 corpus_embeddings = torch.load(
-    "data/processed/corpus_embeddings.pt",
+    (ROOT / "data/processed/corpus_embeddings.pt"),
     map_location="cpu"
 )
 
@@ -151,6 +155,17 @@ for index in dense_indices:
     dense_ranking.append(index.item())
 
 print("Dense ranking prepared:", len(dense_ranking))
+
+
+# Release memory used by dense retrieval
+
+del model
+del corpus_embeddings
+del query_embedding
+del dense_similarities
+del dense_indices
+
+gc.collect()
 
 # 6. Combine rankings using RRF
 
@@ -183,6 +198,93 @@ for index in range(len(chunks)):
     rrf_pairs.append((rrf_scores[index], index))
 
 rrf_pairs.sort(reverse=True)
+
+
+# Load Cross-Encoder model
+
+# Load lightweight Cross-Encoder
+
+torch.set_num_threads(2)
+
+reranker = CrossEncoder(
+    "cross-encoder/ms-marco-TinyBERT-L2-v2",
+    device="cpu",
+    max_length=256
+)
+
+print("Lightweight Cross-Encoder loaded.")
+
+# Prepare top 10 candidates for reranking
+
+candidate_pairs = []
+candidate_indices = []
+
+for position in range(10):
+
+    score, index = rrf_pairs[position]
+
+    candidate_pairs.append(
+        (question_text, chunks[index]["text"])
+    )
+
+    candidate_indices.append(index)
+
+print("Candidate pairs prepared:", len(candidate_pairs))
+
+# Score candidate pairs using Cross-Encoder
+
+reranker_scores = reranker.predict(
+    candidate_pairs,
+    batch_size=2,
+    show_progress_bar=True
+)
+
+# Store scores with their original chunk indices
+
+reranked_pairs = []
+
+for i in range(len(candidate_pairs)):
+
+    index = candidate_indices[i]
+    score = float(reranker_scores[i])
+
+    reranked_pairs.append((score, index))
+
+
+# Sort by relevance score
+
+reranked_pairs.sort(reverse=True)
+
+
+# Display reranked results
+
+print("\nReranked results:")
+
+for position in range(len(reranked_pairs)):
+
+    score, index = reranked_pairs[position]
+
+    print(
+        position + 1,
+        round(score, 4),
+        chunks[index]["chunk_id"]
+    )
+
+
+# Find gold chunk's position after reranking
+
+reranked_gold_rank = None
+
+for position in range(len(reranked_pairs)):
+
+    score, index = reranked_pairs[position]
+
+    if chunks[index]["chunk_id"] == "548355_innings_1":
+
+        reranked_gold_rank = position + 1
+        break
+
+print("Reranked gold rank:", reranked_gold_rank)
 
 
 # Print hybrid top 5

@@ -7,14 +7,14 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "src"))
-from facts_innings import (  # noqa: E402
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from src.data.facts_innings import (  # noqa: E402
     batter_runs, boundary_counts, bowler_wickets, extras_breakdown,
     powerplay_score, split_innings, total_runs,
 )
 
-EVALS = ROOT / "evals"
+EVALS = ROOT / "evals" / "questions"
 RAW = ROOT / "data" / "raw"
 CHUNKS = ROOT / "data" / "processed" / "chunks.jsonl"
 
@@ -418,7 +418,7 @@ def make_stats_v3(matches):
 
 
 def audit_v2_player_appearances(matches, data, fan_years):
-    old_rows = load_jsonl(EVALS / "set_b_stats_v2.jsonl")
+    old_rows = load_jsonl(ROOT / "evals" / "archive" / "v2" / "set_b_stats_v2.jsonl")
     findings = []
     source_seasons = {fan_years[season]: season for season in fan_years}
     for row in old_rows:
@@ -750,7 +750,7 @@ def venue_recomputations(matches):
                     continue
                 main, _ = split_innings(match["innings"])
                 for inn in main:
-                    from facts_innings import total_runs
+                    from src.data.facts_innings import total_runs
                     value = total_runs(inn)
                     if best is None or value > best[0]: best = (value, inn["team"], match["info"]["season"])
             answer = f"{best[1]}: {best[0]} ({best[2]})"
@@ -777,7 +777,7 @@ def season_audit(matches):
 def main():
     EVALS.mkdir(exist_ok=True)
     matches = load_matches(); chunks = load_jsonl(CHUNKS)
-    easy = fix_easy_questions(load_jsonl(EVALS / "set_a_lookup_v2.jsonl"), chunks, matches)
+    easy = fix_easy_questions(load_jsonl(ROOT / "evals" / "archive" / "v2" / "set_a_lookup_v2.jsonl"), chunks, matches)
     hard, rejected = make_hard(matches, chunks)
     set_a = easy + hard
     write_jsonl(EVALS / "set_a_lookup_v3.jsonl", set_a)
@@ -890,7 +890,7 @@ The fan year is derived from the first calendar year in the earliest match date 
 - The local match files do not tell us why match numbers are missing or whether the source corpus is complete.
 - Low-confidence player names are listed above for manual review; the Cricsheet spelling remains available in `player_source_names` and `question_cricsheet_name`.
 """
-    (EVALS / "generation_notes_v3.md").write_text(report, encoding="utf-8")
+    (ROOT / "docs" / "generation_notes_v3.md").write_text(report, encoding="utf-8")
     write_jsonl(EVALS / "set_a_lookup_v3.jsonl", set_a)
     print(report)
 

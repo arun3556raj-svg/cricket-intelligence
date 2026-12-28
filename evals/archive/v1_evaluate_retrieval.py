@@ -2,12 +2,17 @@ import json
 import re
 import math
 from nltk.stem import PorterStemmer
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
 
 # 1. Load evaluation questions
 
 eval_queries = []
 
-with open("data/processed/eval_queries.jsonl", "r", encoding="utf-8") as f:
+with open((ROOT / "data/processed/eval_queries.jsonl"), "r", encoding="utf-8") as f:
     for line in f:
         eval_queries.append(json.loads(line))
 
@@ -18,7 +23,7 @@ print("Evaluation questions loaded:", len(eval_queries))
 
 chunks = []
 
-with open("data/processed/chunks.jsonl", "r", encoding="utf-8") as f:
+with open((ROOT / "data/processed/chunks.jsonl"), "r", encoding="utf-8") as f:
     for line in f:
         chunks.append(json.loads(line))
 

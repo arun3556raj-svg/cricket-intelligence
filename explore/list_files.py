@@ -1,7 +1,11 @@
 from pathlib import Path
 import json
+import sys
 
-files = list(Path("data/raw").glob("*.json"))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+files = list((ROOT / "data/raw").glob("*.json"))
 
 count = 0
 for path in files:

@@ -1,10 +1,15 @@
-import json, math, re, glob
+import json, math, re
 from collections import Counter
+import sys
+from pathlib import Path
 
-with open("data/processed/chunks.jsonl", encoding="utf-8") as f:
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+
+with open((ROOT / "data/processed/chunks.jsonl"), encoding="utf-8") as f:
     chunks = [json.loads(line) for line in f]
 
-path = glob.glob("evals/set_a*v3*")[0]
+path = ROOT / "evals/questions/set_a_lookup_v3.jsonl"
 with open(path, encoding="utf-8") as f:
     questions = [json.loads(line) for line in f]
 questions = [q for q in questions if q["difficulty"] == "easy"]

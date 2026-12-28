@@ -2,13 +2,18 @@ import json
 import os
 import torch
 from sentence_transformers import SentenceTransformer
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
 
 
 # 1. Load corpus
 
 chunks = []
 
-with open("data/processed/chunks.jsonl", "r", encoding="utf-8") as f:
+with open((ROOT / "data/processed/chunks.jsonl"), "r", encoding="utf-8") as f:
     for line in f:
         chunks.append(json.loads(line))
 
@@ -27,7 +32,7 @@ texts = []
 for chunk in chunks:
     texts.append(chunk["text"])
 
-embedding_path = "data/processed/corpus_embeddings.pt"
+embedding_path = ROOT / "data/processed/corpus_embeddings.pt"
 
 if os.path.exists(embedding_path):
 

@@ -2,18 +2,21 @@ import sys
 import json
 from pathlib import Path
 
-sys.path.insert(0, "src")
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
-from sentences import (result_sentence, toss_sentence, player_of_match_sentence,
+
+
+from src.data.sentences import (result_sentence, toss_sentence, player_of_match_sentence,
                        officials_sentence, top_scorer_sentence, top_bowler_sentence,
                        innings_paragraph, boundary_counts, total_runs)
 
-from facts_innings import split_innings, wickets_lost, batter_runs, extras_breakdown
+from src.data.facts_innings import split_innings, wickets_lost, batter_runs, extras_breakdown
 
 ok = 0
 problems = []
 
-for path in Path("data/raw").glob("*.json"):
+for path in (ROOT / "data/raw").glob("*.json"):
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f)
     try:

@@ -1,4 +1,9 @@
-from src.facts_innings import split_innings
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from src.data.facts_innings import split_innings
 import json
 from pathlib import Path
 
@@ -6,7 +11,7 @@ total_main = 0
 total_supers = 0
 total_matches = 0
 
-for path in Path("data/raw").glob("*.json"):
+for path in (ROOT / "data/raw").glob("*.json"):
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
