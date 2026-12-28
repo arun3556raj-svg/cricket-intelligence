@@ -33,7 +33,13 @@ A held-out test is a set of questions I keep aside until the system is finished.
 
 The answer column checks the answer copied from match text, without Groq. With automatic routing, the chatbot got 15/30 lookup answers and 4/5 statistics answers right, and returned "Not found" for 8/8 unanswerable questions, so 27/43 overall.
 
-This test shows that the earlier perfect scores were too optimistic. The search usually finds the right chunk, but the app often picks the wrong sentence from that match or doesn't understand the wording. The held-out set is still small, and I wrote these questions myself. All details are in [evals/results/heldout_v1.md](evals/results/heldout_v1.md). After this first run, I started using these 43 questions for development. I'll use 20 separate questions written by me for the final test.
+This test shows that the earlier perfect scores were too optimistic. In the first run, the app often picked the wrong sentence from a match or didn't understand the wording. The held-out set is still small, and I wrote these questions myself. All details are in [evals/results/heldout_v1.md](evals/results/heldout_v1.md). After this first run, I started using these 43 questions for development. I'll use 20 separate questions written by me for the final test.
+
+### The same 43 questions after fixing problems
+
+I added team nicknames, corrected spelling mistakes and improved how the app chooses the answer. Without Groq, the chatbot now answers 43/43 of these questions correctly: 30/30 match questions, 5/5 statistics questions and 8/8 questions that should return "Not found". v10 puts a correct chunk first for 30/30 match questions, compared with 22/30 in the first run.
+
+These are development results because I used these questions to make the fixes. I haven't rerun Groq after the changes. See [docs/development_fixes.md](docs/development_fixes.md) and [evals/results/development_v2.md](evals/results/development_v2.md).
 
 I checked why v4 got only 4/30. Its saved embeddings match the current chunks, but embedding search alone often returns a different match between the same teams. See [docs/v4_dense_check.md](docs/v4_dense_check.md).
 
@@ -141,6 +147,25 @@ python -m evals.v5_evaluate_groq
 
 This saves progress after each question. If it stops, run the same command again to continue with the saved results and cached responses.
 
+To rerun the development questions after making changes and save separate results:
+
+```powershell
+python -m evals.v6_evaluate_development
+python -m evals.v8_evaluate_groq_development
+```
+
+The second command uses Groq on all 43 questions for four versions.
+
+### Final test
+
+Put my final questions in a text file, one question per line, and run:
+
+```powershell
+python -m evals.v7_run_final_questions my_questions.txt
+```
+
+Add `--llm` to use Groq. The file can also be a CSV file with a `question` column and an optional `expected` column. CSV is a simple table saved as text. The script saves the answers to `evals/results/final_v1.md` and `evals/results/final_v1.json` for me to check, and it won't overwrite the first run.
+
 ## Docker
 
 ```powershell
@@ -178,6 +203,7 @@ There's also a [Colab notebook](notebooks/v1_train_cricket_models.ipynb). The tr
 
 - [How the project works](docs/how_it_works.md)
 - [Decisions and trade-offs](docs/decisions.md)
+- [Fixing the development questions](docs/development_fixes.md)
 - [Organising the project](docs/phase1_organise.md)
 
 ## Data credit

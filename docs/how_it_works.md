@@ -23,6 +23,8 @@ RAG means finding relevant text first and then using that text to answer a quest
 
 All versions are measured on the same questions in [evals/results/results.md](../evals/results/results.md).
 
+Before the chatbot answers, `src/question_text.py` corrects some spelling mistakes. For example, "how many sixs" becomes "how many sixes". `src/aliases.py` contains the team nicknames and player names I added.
+
 ## Statistics and routing
 
 A router decides where each question goes. "How many sixes did KL Rahul hit in 2018?" goes to SQL, the language used to query the database. "Who won CSK vs MI on 21 May 2013?" goes to search.
