@@ -38,6 +38,11 @@ may march april june july august september october november december january feb
 head green young smith sharma singh khan kumar patel pandya
 """.split())
 
+CITY_WORDS = {
+    "chennai", "mumbai", "bangalore", "bengaluru", "kolkata", "hyderabad",
+    "rajasthan", "delhi", "punjab", "lucknow", "kochi", "deccan",
+}
+
 MONTHS = {name.lower(): i for i, name in enumerate(calendar.month_name) if name}
 MONTHS.update({name.lower(): i for i, name in enumerate(calendar.month_abbr) if name})
 
@@ -173,6 +178,19 @@ class EntityResolver:
                     continue
                 raw = " ".join(originals[i:i + size])
                 values = set(values)
+                if size == 1 and phrase in CITY_WORDS:
+                    previous = tokens[i - 1] if i > 0 else ""
+                    if info.venues or previous in {"at", "in"}:
+                        # A city used as a location should not also become a team.
+                        if previous in {"at", "in"} and not info.venues:
+                            values = set()
+                            i += 1
+                            found = True
+                            break
+                        values = set()
+                        i += 1
+                        found = True
+                        break
                 if size == 1:
                     short = next((k for k in CASE_SENSITIVE if k.lower() == phrase), None)
                     if short and raw != short:

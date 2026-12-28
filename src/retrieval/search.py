@@ -335,6 +335,21 @@ class SearchEngine:
         if not positions:
             return None
         positions.sort(key=lambda x: x[0])
+
+        # Look for the team named next to the action, for example
+        # "how many sixes did Kolkata Knight Riders hit".
+        for team, group in zip(info.teams, info.team_filters):
+            names = set(group + [team])
+            names.update(k for k, v in TEAM_SHORT_NAMES.items() if v == team)
+            for name in names:
+                n = re.escape(normalize(name))
+                patterns = [
+                    rf"\bdid {n} (?:hit|score|make|get|receive|post|put)\b",
+                    rf"\b{n} (?:innings|powerplay|first six|score|extras|boundary|boundaries)\b",
+                    rf"\b(?:for|against) {n}\b",
+                ]
+                if any(re.search(p, text) for p in patterns[:2]):
+                    return group
         return positions[0][1]
 
     def search(self, question, version="v9", k=5):
