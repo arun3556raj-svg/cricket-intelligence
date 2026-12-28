@@ -1,0 +1,37 @@
+{
+  "training_questions": 288,
+  "evaluation_questions": 122,
+  "epochs": 12,
+  "device": "cpu",
+  "training_seconds": 13.03,
+  "parameters": 76418,
+  "losses": [
+    0.4236,
+    0.0468,
+    0.0093,
+    0.0005,
+    0.0002,
+    0.0002,
+    0.0002,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001
+  ],
+  "rules": {
+    "correct": 122,
+    "questions": 122,
+    "accuracy": 1.0
+  },
+  "logistic_regression": {
+    "correct": 111,
+    "questions": 122,
+    "accuracy": 0.9098
+  },
+  "transformer": {
+    "correct": 116,
+    "questions": 122,
+    "accuracy": 0.9508
+  }
+}

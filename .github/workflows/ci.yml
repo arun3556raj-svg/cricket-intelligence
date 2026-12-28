@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main, "cursor/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-dev.txt
+      - name: Run tests
+        run: python -m pytest -q tests
+      - name: Check that no private files are tracked
+        shell: bash
+        run: |
+          if git ls-files | grep -E '(^|/)\.env$|^data/raw/'; then
+            echo "Private files are tracked by git."
+            exit 1
+          fi
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Docker image
+        run: docker build -t cricket-intelligence .
+      - name: Check running container
+        run: |
+          docker run -d --name cricket -p 8000:8000 cricket-intelligence
+          for i in $(seq 1 60); do
+            if curl -sf http://localhost:8000/api/health; then
+              docker logs cricket
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs cricket
+          exit 1
